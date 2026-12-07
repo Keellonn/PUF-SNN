@@ -484,7 +484,7 @@ class ReconciliationAssessment:
                              new_scientific_attempts=0, new_statistical_samples=0))
 
 
-def reconcile_ledger(index, records, *, verifier=None):
+def reconcile_ledger(index, records, *, verifier=None, compact=False):
     """Streaming-compatible read-only pass; retain IDs/hashes and narrow projections.
 
     After the first fault, continue diagnosing raw records but perform no more
@@ -498,6 +498,7 @@ def reconcile_ledger(index, records, *, verifier=None):
                      missing=0, duplicate=0, unknown=0, locally_verified=0)
     issues, seen, hashes, outcomes, readings, stopped = [], set(), {}, {}, {}, False
     previous_index = -1
+    verified_replays = 0
     for ordinal, envelope in enumerate(records):
         counts["records"] += 1
         identity = f"record:{ordinal:06d}"
@@ -552,10 +553,16 @@ def reconcile_ledger(index, records, *, verifier=None):
             check(verifier is not None, "unmet:trusted-replay-input-provider")
             handle = verifier.verify(planned, envelope)
             outcome = verifier.project(handle, planned, raw_digest)
+            verified_replays += 1
+            if compact:
+                # Facts are already projected. Retain no second handle/outcome
+                # table and compare canonical reading identities, not bit graphs.
+                del verifier._issued[handle]
             outcomes[identity] = outcome
             if a["policy"] != T:
                 readings[b["device_id"], b["condition"], b["attempt_index"], a["policy"]] = (
-                    identity, tuple(tuple(r["response"]) for r in row["readings"]), outcome.reconstruction)
+                    identity, tuple(r["response_sha256"] if compact else tuple(r["response"])
+                                    for r in row["readings"]), outcome.reconstruction)
                 bits = readings[b["device_id"], b["condition"], b["attempt_index"], a["policy"]][1]
                 peer = readings.get((b["device_id"], b["condition"], b["attempt_index"], M if a["policy"] == S else S))
                 if peer and bits[0] != peer[1][0]:
@@ -601,7 +608,7 @@ def reconcile_ledger(index, records, *, verifier=None):
     return ReconciliationAssessment(dict(counts), tuple(sorted(set(issues))), tuple(sorted(hashes.items())),
         tuple(sorted(outcomes.values(), key=lambda o: o.execution_index)), complete, index._final_checked,
         verifier.replay_decodes if verifier else 0, verifier.enrollment_check_decodes if verifier else 0,
-        len(verifier._issued) if verifier else 0, prerequisites)
+        verified_replays, prerequisites)
 
 
 def compare_passes(first, second):

@@ -1,0 +1,608 @@
+{
+  "version": "final-execution-candidate-resource-handoff-v1",
+  "status": "reviewable-not-authorized",
+  "qualification_of_changed_integrated_candidate": false,
+  "reserved_scientific_attempts": 0,
+  "reserved_random_stream_draws": 0,
+  "integrated_18_or_180_qualification_executed": false,
+  "authorization_issued": false,
+  "guarded_regressions": {
+    "groups": 33,
+    "run": 624,
+    "passes": 622,
+    "skips": 2,
+    "failures": 0,
+    "errors": 0,
+    "seconds": 251.568,
+    "log": "tmp/final-candidate-development-002/guarded-003.txt",
+    "log_sha256": "d1552c15bf2531476d8d964e17b88cde90553375eb69a0c80ab2c054fea5fa6d",
+    "skip_reasons": [
+      "symlink creation unavailable without platform privilege",
+      "POSIX directory-fsync integration only"
+    ]
+  },
+  "static_compile": {
+    "files": 56,
+    "passed": true
+  },
+  "runbook_command_syntax": {
+    "powershell_parsed": true,
+    "commands_executed": false
+  },
+  "complete_artificial_envelopes": {
+    "artificial_only": true,
+    "complete_receipt_bytes": 108133910,
+    "complete_run_bytes": 214251064,
+    "concurrent_actual_index_attempts": 108000,
+    "executable": "C:\\PUF+SNN_SharedRepo\\PUF-SNN\\.venv\\Scripts\\python.exe",
+    "limitations": [
+      "Artificial identity lengths/128-entry snapshot; reviewed actual encodings must fit before publication",
+      "AST-selected exact pure source; intended scientific environment still needs researcher characterization",
+      "Kernel caps bind the worker; one-second diagnostic samples can miss transient resident peaks",
+      "No full-scale filesystem throughput, enrollment, replay, cross-device BCH caches or trained inference measured"
+    ],
+    "limits_provisional": true,
+    "measurements": [
+      {
+        "after": {
+          "peak_pagefile": 1663045632,
+          "peak_working_set": 418508800,
+          "private_commit": 1663045632,
+          "working_set": 418508800
+        },
+        "before": {
+          "peak_pagefile": 1577078784,
+          "peak_working_set": 334467072,
+          "private_commit": 1564164096,
+          "working_set": 322519040
+        },
+        "seconds": 4.783423699998821,
+        "stage": "artificial-bindings"
+      },
+      {
+        "after": {
+          "peak_pagefile": 2345934848,
+          "peak_working_set": 1099657216,
+          "private_commit": 2345934848,
+          "working_set": 1099657216
+        },
+        "before": {
+          "peak_pagefile": 1663045632,
+          "peak_working_set": 418508800,
+          "private_commit": 1663045632,
+          "working_set": 418508800
+        },
+        "seconds": 9.437463100002788,
+        "stage": "schedule-graph"
+      },
+      {
+        "after": {
+          "peak_pagefile": 2776522752,
+          "peak_working_set": 1529663488,
+          "private_commit": 2561789952,
+          "working_set": 1315414016
+        },
+        "before": {
+          "peak_pagefile": 2345934848,
+          "peak_working_set": 1099718656,
+          "private_commit": 2345934848,
+          "working_set": 1099718656
+        },
+        "seconds": 1.6508350999938557,
+        "stage": "complete-run-canonical-buffer"
+      },
+      {
+        "after": {
+          "peak_pagefile": 3252400128,
+          "peak_working_set": 2005204992,
+          "private_commit": 3037728768,
+          "working_set": 1790959616
+        },
+        "before": {
+          "peak_pagefile": 2776522752,
+          "peak_working_set": 1529663488,
+          "private_commit": 2561789952,
+          "working_set": 1315414016
+        },
+        "seconds": 8.367798899998888,
+        "stage": "complete-run-parse-overlap"
+      },
+      {
+        "after": {
+          "peak_pagefile": 3252400128,
+          "peak_working_set": 2005204992,
+          "private_commit": 3037728768,
+          "working_set": 1790971904
+        },
+        "before": {
+          "peak_pagefile": 3252400128,
+          "peak_working_set": 2005204992,
+          "private_commit": 3037728768,
+          "working_set": 1790967808
+        },
+        "seconds": 6.715473700001894,
+        "stage": "complete-run-stream-canonical-hash"
+      },
+      {
+        "after": {
+          "peak_pagefile": 3252400128,
+          "peak_working_set": 2005204992,
+          "private_commit": 1863290880,
+          "working_set": 617889792
+        },
+        "before": {
+          "peak_pagefile": 3252400128,
+          "peak_working_set": 2005204992,
+          "private_commit": 1690521600,
+          "working_set": 446353408
+        },
+        "seconds": 19.714466899997205,
+        "stage": "complete-receipt-body"
+      },
+      {
+        "after": {
+          "peak_pagefile": 3252400128,
+          "peak_working_set": 2005204992,
+          "private_commit": 1763373056,
+          "working_set": 520265728
+        },
+        "before": {
+          "peak_pagefile": 3252400128,
+          "peak_working_set": 2005204992,
+          "private_commit": 1762119680,
+          "working_set": 519004160
+        },
+        "seconds": 7.45205139999598,
+        "stage": "complete-receipt-authentication"
+      },
+      {
+        "after": {
+          "peak_pagefile": 3252400128,
+          "peak_working_set": 2005204992,
+          "private_commit": 1872801792,
+          "working_set": 628883456
+        },
+        "before": {
+          "peak_pagefile": 3252400128,
+          "peak_working_set": 2005204992,
+          "private_commit": 1763373056,
+          "working_set": 520265728
+        },
+        "seconds": 0.9145692000020063,
+        "stage": "complete-receipt-canonical-buffer"
+      },
+      {
+        "after": {
+          "peak_pagefile": 3252400128,
+          "peak_working_set": 2005204992,
+          "private_commit": 2051964928,
+          "working_set": 808783872
+        },
+        "before": {
+          "peak_pagefile": 3252400128,
+          "peak_working_set": 2005204992,
+          "private_commit": 1872801792,
+          "working_set": 628883456
+        },
+        "seconds": 3.5224167999986093,
+        "stage": "first-complete-receipt-parse-overlap"
+      },
+      {
+        "after": {
+          "peak_pagefile": 3252400128,
+          "peak_working_set": 2005204992,
+          "private_commit": 2281988096,
+          "working_set": 1038503936
+        },
+        "before": {
+          "peak_pagefile": 3252400128,
+          "peak_working_set": 2005204992,
+          "private_commit": 2051964928,
+          "working_set": 808783872
+        },
+        "seconds": 3.6313060999964364,
+        "stage": "second-complete-receipt-parse-overlap"
+      },
+      {
+        "after": {
+          "peak_pagefile": 3252400128,
+          "peak_working_set": 2005204992,
+          "private_commit": 2283040768,
+          "working_set": 1039564800
+        },
+        "before": {
+          "peak_pagefile": 3252400128,
+          "peak_working_set": 2005204992,
+          "private_commit": 2281988096,
+          "working_set": 1038512128
+        },
+        "seconds": 6.460859200000414,
+        "stage": "first-receipt-authentication-check"
+      },
+      {
+        "after": {
+          "peak_pagefile": 3252400128,
+          "peak_working_set": 2005204992,
+          "private_commit": 2284089344,
+          "working_set": 1040617472
+        },
+        "before": {
+          "peak_pagefile": 3252400128,
+          "peak_working_set": 2005204992,
+          "private_commit": 2283040768,
+          "working_set": 1039564800
+        },
+        "seconds": 6.662881900003413,
+        "stage": "second-receipt-authentication-check"
+      },
+      {
+        "after": {
+          "peak_pagefile": 3252400128,
+          "peak_working_set": 2005204992,
+          "private_commit": 2284089344,
+          "working_set": 1040617472
+        },
+        "before": {
+          "peak_pagefile": 3252400128,
+          "peak_working_set": 2005204992,
+          "private_commit": 2284089344,
+          "working_set": 1040617472
+        },
+        "seconds": 7.252010699994571,
+        "stage": "complete-two-receipt-population-comparison"
+      }
+    ],
+    "proposed_limits": {
+      "receipt_bytes": 117440512,
+      "run_bytes": 234881024
+    },
+    "python": "3.12.4 (tags/v3.12.4:8e8a4ba, Jun  6 2024, 19:30:16) [MSC v.1940 64 bit (AMD64)]",
+    "refusals": {
+      "bad-authentication": "refused",
+      "inconsistent-population": "refused",
+      "malformed": "refused",
+      "nonfinite": "refused",
+      "oversized": "refused",
+      "truncated": "refused"
+    },
+    "reserved_random_stream_draws": 0,
+    "reserved_scientific_attempts": 0,
+    "scientific_imports": "existing intended runtime behind nonreserved guard; no scientific operations",
+    "smallest_16MiB_rounded_measured_contracts": {
+      "receipt": 117440512,
+      "run": 218103808
+    },
+    "source_sha256": {
+      "src/python/puf_snn/experiments/shared_noise_final_analysis_v1.py": "c13298492fea360f1d9262476ec7e46fda734e279b2f9818c483285b19a06c0b",
+      "src/python/puf_snn/experiments/shared_noise_final_contracts_v1.py": "48a00508c4ce895e2dd2425c619c3ff87992769d245308e1517538815a31f4cc",
+      "src/python/puf_snn/experiments/shared_noise_final_reporting_v1.py": "1e4f6931a3b4f67f10bd0607a2df8abba6ba8fa4191d3b002a306e61075e75a2",
+      "tools/characterize_shared_noise_envelopes_v1.py": "bb08a39764212de0920f17b48026285ac8d5e0ce1cd5acb9a22f1249e86500d6",
+      "tools/characterize_shared_noise_resources_v1.py": "fc13afcb962d37916ac5a8ddce202986f88aa9592f416c5141edf395d39af91d"
+    },
+    "version": "complete-artificial-envelopes-v1"
+  },
+  "native_aggregate_observation": {
+    "artificial_only": true,
+    "nominal_job_commit_limit": 104857600,
+    "observed_peak_job_commit": 109584384,
+    "first_40MiB_allocation": "allocated",
+    "second_40MiB_allocation": "refused",
+    "process_limit": 83886080,
+    "interpretation": "kernel commit admission refusal; not an instantaneous high-water guarantee",
+    "caps_increased": false
+  },
+  "final_contract": {
+    "authority": "externally issued authenticated release and single-use permits required",
+    "final_limits": {
+      "acceptance_seconds": 7200,
+      "admission_commit": 17179869184,
+      "admission_disk": 60129542144,
+      "admission_physical": 17179869184,
+      "allocation_estimate": 17179869184,
+      "commit_floor": 3221225472,
+      "disk_floor": 17179869184,
+      "files": 900000,
+      "logical_bytes": 12884901888,
+      "physical_floor": 8589934592,
+      "process_commit": 6442450944,
+      "replay_seconds": 43200,
+      "setup_seconds": 7200,
+      "total_seconds": 172800,
+      "tree_commit": 13958643712,
+      "writer_seconds": 57600
+    },
+    "gates": [
+      "scientific-adoption",
+      "secondary-reporting",
+      "calibration-provenance-disposition",
+      "calibration-full-audit",
+      "researcher-selection-acknowledgment",
+      "windows-durability",
+      "incremental-detection-timing",
+      "resources",
+      "access-qualification",
+      "independent-review",
+      "qualification-18",
+      "qualification-180",
+      "guarded-regressions",
+      "source-runtime-freeze"
+    ],
+    "receipt_limit": 117440512,
+    "run_metadata_limit": 234881024,
+    "version": "shared-noise-final-release-candidate-v1"
+  },
+  "historical_and_source_review": {
+    "historical_review_files": 116,
+    "all_unchanged": true,
+    "assessment_14_reports_unchanged": [
+      {
+        "path": "terminal.txt",
+        "sha256": "8b21507ecfced86853a7bf415253c1cdb6fa2bfb317384c077594199827dfb1d",
+        "unchanged_from_assessment": true
+      },
+      {
+        "path": "host.json",
+        "sha256": "00632e92f40a79a9cfa759a23b3841f8be3db26faf55be0f8df5e2c09a850595",
+        "unchanged_from_assessment": true
+      },
+      {
+        "path": "preflight/preflight.json",
+        "sha256": "c427ac695ca12bc5d857e8e3e2bd0a2adc7594ec352fbb9ef867171f1fa9be87",
+        "unchanged_from_assessment": true
+      },
+      {
+        "path": "resource-scenario.json",
+        "sha256": "66799325b81313509b1311e3a3a809597a9179c9131fe1aa7186e97a71754bd6",
+        "unchanged_from_assessment": true
+      },
+      {
+        "path": "demo18-control/supervision.json",
+        "sha256": "0bbc3a2fd947e6d68e777c36037e8f6b88973282c1ae68279bea2a7d8d203141",
+        "unchanged_from_assessment": true
+      },
+      {
+        "path": "demo180-control/supervision.json",
+        "sha256": "16ee6ab9c95b328d950271db6fb75c2483dcf60305d153f87b4bf1ee19a3eb3b",
+        "unchanged_from_assessment": true
+      },
+      {
+        "path": "demo18/windows-summary.json",
+        "sha256": "e6606e2fa58ac998df31423aa1500d138e1ac7cf4b328ea1e77d2090341aca88",
+        "unchanged_from_assessment": true
+      },
+      {
+        "path": "demo18/nonfinal-acceptance.json",
+        "sha256": "5f3d88f44ffa7954868136173d457587af230a66365eb51798b566d4e32e025b",
+        "unchanged_from_assessment": true
+      },
+      {
+        "path": "demo18/pass-1.json",
+        "sha256": "0ae7002d3eb3120e90ec474b83999c6bdbf66306ce75f75ad086f5ed54c249ab",
+        "unchanged_from_assessment": true
+      },
+      {
+        "path": "demo18/pass-2.json",
+        "sha256": "5fa4146dba8afda60eb1ecc1344beabb2bf77bfef6fb68a883cfea24cd4699a4",
+        "unchanged_from_assessment": true
+      },
+      {
+        "path": "demo180/windows-summary.json",
+        "sha256": "b33ffc662ff0bc04d089983bd2a6470c8f3a03ce12922a845159d3e04df2fb01",
+        "unchanged_from_assessment": true
+      },
+      {
+        "path": "demo180/nonfinal-acceptance.json",
+        "sha256": "f61a3f85104ec24b7810bd143286b2b4f322df5d6821bd88a99d109361f0e794",
+        "unchanged_from_assessment": true
+      },
+      {
+        "path": "demo180/pass-1.json",
+        "sha256": "b9d79c2de87a0914df0a93e2ba4145f80608729376c3db3625214b36aa137420",
+        "unchanged_from_assessment": true
+      },
+      {
+        "path": "demo180/pass-2.json",
+        "sha256": "304c0972080fbcefc88d8877932d7cbd3fbafcfd60b9840ed10a699c5a4aa936",
+        "unchanged_from_assessment": true
+      }
+    ],
+    "qualified_frozen_sources": {
+      "demo18": {
+        "matches": 51,
+        "total": 51
+      },
+      "demo180": {
+        "matches": 51,
+        "total": 51
+      }
+    },
+    "candidate_manifest": {
+      "status": "development-review-identities-not-approved-release-freeze",
+      "changed_from_task_baseline": [
+        {
+          "path": "src/python/puf_snn/experiments/shared_noise_final_analysis_v1.py",
+          "before_sha256": "8078f9f3a2cb9335e558233c42820471e326d875181de0a647bd9b69fee61451",
+          "after_sha256": "c13298492fea360f1d9262476ec7e46fda734e279b2f9818c483285b19a06c0b"
+        },
+        {
+          "path": "src/python/puf_snn/experiments/shared_noise_final_evidence_v1.py",
+          "before_sha256": "d29fa43a7f302cb27a1d2d48cb20a8a9552673c5b160be6fa2275ed040c984ff",
+          "after_sha256": "c4d9260d7130b866bcb694d8e99f0e858c4ffb88b1a36d56c1f8f2207974d351"
+        },
+        {
+          "path": "src/python/puf_snn/experiments/shared_noise_final_execution_v1.py",
+          "before_sha256": "31f7ff28ef2b8766cb1c79914e2948f4c3a74c9294dda5a1015e794d78d3203d",
+          "after_sha256": "445a3b52ad786d19bfbc4757cf4e38b1ff89dadf1625d2091930591c99967558"
+        },
+        {
+          "path": "src/python/puf_snn/experiments/shared_noise_final_incremental_guard_v1.py",
+          "before_sha256": "0f83ad2501cf88878ae98a91d6f34a3caa0343cd7ac56ca535596adae64652f8",
+          "after_sha256": "ce90567dc5cdd5fe7f9bec4a9a7c0d35b398e82052ded31113f4283cd0b3a90b"
+        },
+        {
+          "path": "src/python/puf_snn/experiments/shared_noise_final_persistence_v1.py",
+          "before_sha256": "6622f7825353cc11289c5d520d109dbe28b6d93de879299f17124d4d0116e4df",
+          "after_sha256": "eaba65ceea38dd9be09089ebf9b8e6a188d4b62efa228880fe1ff415befbb0fe"
+        },
+        {
+          "path": "src/python/puf_snn/experiments/shared_noise_final_production_v1.py",
+          "before_sha256": "2ab3e42807740f2085902f64abbe8369ed1362da4922179aa5be4304abb34cc4",
+          "after_sha256": "dfffbeb8d227def1dcbdee85c0a7049106e8013569f77fcf191b866cc612cfc1"
+        },
+        {
+          "path": "tools/run_shared_noise_guarded_regressions_v1.py",
+          "before_sha256": "2dd9f7957a45d8de7122ae6d9c1d266019a0f42e9ca9dc3c9a0f9a78300e570f",
+          "after_sha256": "3d7ab91fa204d73200bbdb062fcfc1aca059c33a3d70913df5c87fbaea364b9b"
+        },
+        {
+          "path": "tools/run_shared_noise_windows_v1.py",
+          "before_sha256": "648c35616a812011a7d71ec6bc1e8c2baa65795063e9ca3a66c6f67ec54b25d5",
+          "after_sha256": "26ef0faea98509bd3f900a339641491ba9cd514f00bd0c2a6c27245ba5ec2f96"
+        },
+        {
+          "path": "tools/shared_noise_windows_ops_v1.py",
+          "before_sha256": "ef2f647bf1795b382f42cd26b7631229bb4c8733f47d3cca7f803ce5fc565cee",
+          "after_sha256": "48a730a03e5529acf8589f21de0e74eeda628b46326c7f9341bcc7fa6b00f7ba"
+        }
+      ],
+      "new_candidate_files": [
+        {
+          "path": "src/python/puf_snn/experiments/shared_noise_checkpoint_candidate_v1.py",
+          "sha256": "2a9e4a43af796119997bddd02e8e2c8a6da3aefc0e0240f592c35c41c75dd74a"
+        },
+        {
+          "path": "src/python/puf_snn/experiments/shared_noise_final_contracts_v1.py",
+          "sha256": "48a00508c4ce895e2dd2425c619c3ff87992769d245308e1517538815a31f4cc"
+        },
+        {
+          "path": "src/python/puf_snn/experiments/shared_noise_final_journal_v1.py",
+          "sha256": "7b7bb8e999bcc7325d154dc9b8269b89e564134177611d96b65c0a2d3e0e41d9"
+        },
+        {
+          "path": "src/python/puf_snn/experiments/shared_noise_final_reporting_v1.py",
+          "sha256": "1e4f6931a3b4f67f10bd0607a2df8abba6ba8fa4191d3b002a306e61075e75a2"
+        },
+        {
+          "path": "src/python/puf_snn/experiments/shared_noise_final_candidate_v1.py",
+          "sha256": "1b0483a2c94a4d86cb855237a8866ccb66c93101bd42fd6f908d6ac7e9da94a1"
+        },
+        {
+          "path": "tools/shared_noise_candidate_ops_v1.py",
+          "sha256": "97f1f8e52353151109712be35c3755f6a49ca9a06dfb70d789ce38841191559c"
+        },
+        {
+          "path": "tools/run_shared_noise_final_candidate_v1.py",
+          "sha256": "0bd047c9065dc132ef40f998e7c02557216eb1d8aff6273e537198b0c285b9a1"
+        },
+        {
+          "path": "tools/run_shared_noise_incremental_candidate_v1.py",
+          "sha256": "81ba49a774fefeda4b642bf6a8b14deb444a8eb75998efdf290f86c2594fef68"
+        },
+        {
+          "path": "tools/characterize_shared_noise_envelopes_v1.py",
+          "sha256": "bb08a39764212de0920f17b48026285ac8d5e0ce1cd5acb9a22f1249e86500d6"
+        },
+        {
+          "path": "tests/experiments/test_shared_noise_checkpoint_candidate_v1.py",
+          "sha256": "41e0da145ce9fcc042ac472b3120443507d99c4c2e206a16a6bb2138aa6be7da"
+        },
+        {
+          "path": "tests/experiments/test_shared_noise_final_reporting_v1.py",
+          "sha256": "788478ce864f0364cf7b3a0fe7b3d1717641666d74851a8b60d3e0554b8b7898"
+        },
+        {
+          "path": "tests/experiments/test_shared_noise_final_candidate_wiring_v1.py",
+          "sha256": "0d6f5a5881b0852f97cfe2a4c7ac8b7943498ca63b8191f88754900f5ff26a9a"
+        },
+        {
+          "path": "tests/tools/test_shared_noise_final_candidate_contracts_v1.py",
+          "sha256": "aee853280e8ce21d8c41e207601cf896cc0422aa2abb007f9d3a4db1b57091cb"
+        },
+        {
+          "path": "src/python/puf_snn/experiments/shared_noise_final_analysis_v1.py",
+          "sha256": "c13298492fea360f1d9262476ec7e46fda734e279b2f9818c483285b19a06c0b"
+        },
+        {
+          "path": "src/python/puf_snn/experiments/shared_noise_final_evidence_v1.py",
+          "sha256": "c4d9260d7130b866bcb694d8e99f0e858c4ffb88b1a36d56c1f8f2207974d351"
+        },
+        {
+          "path": "src/python/puf_snn/experiments/shared_noise_final_execution_v1.py",
+          "sha256": "445a3b52ad786d19bfbc4757cf4e38b1ff89dadf1625d2091930591c99967558"
+        },
+        {
+          "path": "src/python/puf_snn/experiments/shared_noise_final_incremental_guard_v1.py",
+          "sha256": "ce90567dc5cdd5fe7f9bec4a9a7c0d35b398e82052ded31113f4283cd0b3a90b"
+        },
+        {
+          "path": "src/python/puf_snn/experiments/shared_noise_final_persistence_v1.py",
+          "sha256": "eaba65ceea38dd9be09089ebf9b8e6a188d4b62efa228880fe1ff415befbb0fe"
+        },
+        {
+          "path": "src/python/puf_snn/experiments/shared_noise_final_production_v1.py",
+          "sha256": "dfffbeb8d227def1dcbdee85c0a7049106e8013569f77fcf191b866cc612cfc1"
+        },
+        {
+          "path": "tools/run_shared_noise_guarded_regressions_v1.py",
+          "sha256": "3d7ab91fa204d73200bbdb062fcfc1aca059c33a3d70913df5c87fbaea364b9b"
+        },
+        {
+          "path": "tools/run_shared_noise_windows_v1.py",
+          "sha256": "26ef0faea98509bd3f900a339641491ba9cd514f00bd0c2a6c27245ba5ec2f96"
+        },
+        {
+          "path": "tools/shared_noise_windows_ops_v1.py",
+          "sha256": "48a730a03e5529acf8589f21de0e74eeda628b46326c7f9341bcc7fa6b00f7ba"
+        },
+        {
+          "path": "tests/experiments/test_shared_noise_final_execution_v1.py",
+          "sha256": "8c50f201634278b1822ebf142b8c8c9f186920f4f0493a6c306dcd7fa6b1db74"
+        }
+      ]
+    },
+    "science_files": {
+      "configs\\shared_noise_final_v1.json": "a3890cb9d3b05a6add82d514ac871da87fa053a3f6cb22c1d2e5e404fd60f8b4",
+      "docs\\week11\\week11-final-correlated-noise-study-specification-v1-proposed.md": "aa0a1fe161bcd4df8f6c95401cf505f018568a7d9427f978aca0b8c58352865c"
+    }
+  },
+  "coverage": {
+    "segment_capacity": 512,
+    "segments": 211,
+    "historical_per_observer": 11451360,
+    "incremental_plus_terminal_per_observer": 215520,
+    "ratio": 53.13363028953229,
+    "interpretation": "coverage reduction, not measured speedup or literal inner-read count"
+  },
+  "projections": {
+    "status": "assessment scenario pending researcher candidate requalification",
+    "planning_hours": 36,
+    "stop_hours": 48,
+    "assessment_base_hours": 13.12,
+    "assessment_doubled_hours": 26.24,
+    "extra_setup_hours": 2,
+    "extra_analysis_hours": 1,
+    "uncertainty_hours": 6,
+    "core_files": 648000,
+    "approximate_total_files": 650000,
+    "logical_GiB": [
+      4,
+      6
+    ],
+    "rounded_file_data_GiB": [
+      6,
+      8
+    ],
+    "metadata_allowance_GiB": 2,
+    "backup_destination_reserve_GiB": 18,
+    "backup_separate_window_hours": 2
+  },
+  "historical_task14_violation": "Reserved scheduling/common-offset regeneration; exact partial draw count unknown; disclosure preserved",
+  "limitations": [
+    "No personal candidate 18/180 qualification executed",
+    "No actual cross-account ACL/Job qualification",
+    "No full-scale filesystem/enrollment/replay/BCH-cache/reporting transient peak measured",
+    "Native allocation refusal is not an instantaneous high-water guarantee; sampled overshoot stops remain",
+    "Characterization used actual intended environment; its generic limitation string still requires researcher personal rerun",
+    "No final scientific/calibration/policy adoption, independent review, approved freeze or one-use permit provided"
+  ]
+}

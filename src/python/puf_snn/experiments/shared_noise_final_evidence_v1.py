@@ -12,9 +12,9 @@ hard link, directory fsync (when requested/supported), unlink pending, directory
 fsync. A persistent exclusive writer lease covers failures at all these boundaries.
 Failures poison the writer, retain evidence and never trigger retries or rollback.
 On POSIX, directory-fsync requests fail closed on unsupported operations; filesystem,
-mount and hardware semantics still require host qualification. On Windows the only
-implemented mode explicitly reports fixture-process-only: file fsync is used but
-directory-entry/power-loss durability is NOT established. Neither mode certifies
+mount and hardware semantics still require host qualification. Windows supports
+the original fixture-process-only mode and proposed windows-file-sync-v1 policy:
+both use file fsync without directory-entry/power-loss durability. No mode certifies
 power-loss safety merely from successful system calls. No historical evidence
 writer is reused: its overwrite/rename/sealing semantics are incompatible. The
 tested planner canonical JSON, strict parser and object-digest recipe are reused.
@@ -56,7 +56,7 @@ VERSION = "shared-noise-final-evidence-v1"
 CUSTODY_VERSION = VERSION + ":protected-source-v1"
 PREFIX = "fixture-evidence-"
 FAULTS = ("numerical_comparison", "infrastructure", "resource", "integrity", "operator_stop")
-MODES = ("directory-fsync", "fixture-process-only")
+MODES = ("directory-fsync", "fixture-process-only", "windows-file-sync-v1")
 MAX_ATTEMPTS = 108_000
 MAX_HEADER = 128 * 1024 * 1024
 MAX_EVENT = 8192
@@ -138,6 +138,18 @@ class PlannedFixture:
                    b["population_id"], b["device_id"], b["enrollment_id"], a["policy"])
 
 
+def planned_type_for(context):
+    if type(context) is JournalContext:
+        return PlannedFixture
+    from .shared_noise_final_journal_v1 import FinalJournalContext, FinalPlannedAttempt
+    check(type(context) is FinalJournalContext, "closed-journal-context-required")
+    return FinalPlannedAttempt
+
+
+def planned_for(context, planned):
+    return planned_type_for(context).from_planned(planned)
+
+
 def _checked_path(fixture_root, directory):
     """Fixed direct-child namespace; never create root or any results namespace."""
     for raw in (os.fspath(fixture_root), os.fspath(directory)):
@@ -183,12 +195,16 @@ class Durability:
 
     directory-fsync is unavailable on Windows in this implementation. Explicit
     fixture-process-only mode cannot be mistaken for a power-loss guarantee.
+    windows-file-sync-v1 explicitly retains file fsync and exclusive hard-link
+    publication without a directory persistence barrier. It is a reviewed-policy
+    CANDIDATE, not authorization, host qualification or power-loss durability.
     No operation is retried, including EINTR/sharing/disk-full errors.
     """
 
     def __init__(self, mode):
         check(mode in MODES, "unsupported-durability-mode")
         check(mode != "directory-fsync" or os.name == "posix", "directory-durability-unavailable")
+        check(mode != "windows-file-sync-v1" or os.name == "nt", "native-windows-required")
         self.mode = mode
 
     def sync_file(self, descriptor):
@@ -212,7 +228,9 @@ class Durability:
 
 def _publish(directory, name, raw, io):
     pending = directory / (name + ".pending")
-    fd = os.open(pending, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600)
+    # Canonical JSON has no newlines, but protected source snapshots/keys may.
+    # Windows CRT text descriptors would translate LF and corrupt exact bytes.
+    fd = os.open(pending, os.O_WRONLY | os.O_CREAT | os.O_EXCL | getattr(os, "O_BINARY", 0), 0o600)
     try:
         offset = 0
         while offset < len(raw):
@@ -345,9 +363,14 @@ class Inspection:
 def inspect_journal(fixture_root, directory):
     """Read only; never repair, remove residue, resume work or emit a receipt."""
     directory = _checked_path(fixture_root, directory)
+    return _inspect_directory(directory, _parse_header, Inspection)
+
+
+def _inspect_directory(directory, parse_header, inspection_type):
+    """Shared transition inspector; adapters supply closed identity/path contracts."""
     check(directory.is_dir(), "journal-directory-required")
     raw = _read(directory / "journal.json", MAX_HEADER)
-    header = _parse_header(raw)
+    header = parse_header(raw)
     issues, history, hashes, states, operations = [], [], [], {}, {}
     previous = sha256(raw).hexdigest()
     files = sorted(directory.iterdir(), key=lambda p: p.name)
@@ -379,7 +402,7 @@ def inspect_journal(fixture_root, directory):
             issues.append(str(error))
             break
     attempts = header["attempts"]
-    return Inspection(raw, tuple(history), tuple(hashes), tuple(sorted(set(issues))),
+    return inspection_type(raw, tuple(history), tuple(hashes), tuple(sorted(set(issues))),
         tuple(a["policy_attempt_id"] for a in attempts if a["policy_attempt_id"] not in states),
         tuple(a["policy_attempt_id"] for a in attempts if states.get(a["policy_attempt_id"]) == "started"),
         tuple(a["policy_attempt_id"] for a in attempts if states.get(a["policy_attempt_id"]) == "fault"))
@@ -393,15 +416,22 @@ class FixtureJournal:
     never imputed. Terminal faults stop future starts, regardless of outcome.
     """
 
+    context_type = JournalContext
+    planned_type = PlannedFixture
+    path_check = staticmethod(_checked_path)
+    header_builder = staticmethod(_header)
+    header_parser = staticmethod(_parse_header)
+    inspector = staticmethod(lambda root, directory: inspect_journal(root, directory))
+
     def __init__(self):
         raise TypeError("use-create")
 
     @classmethod
     def create(cls, fixture_root, directory, context, attempts, *, durability="directory-fsync", io=None):
-        directory = _checked_path(fixture_root, directory)
+        directory = cls.path_check(fixture_root, directory)
         barrier = Durability(durability) if io is None else io
         check(type(barrier) is Durability and barrier.mode == durability, "durability-interface-required")
-        header = _header(context, tuple(attempts), durability)
+        header = cls.header_builder(context, tuple(attempts), durability)
         raw = canonical(header)
         check(len(raw) <= MAX_HEADER, "header-size-cap")
         directory.mkdir(exist_ok=False)
@@ -593,8 +623,8 @@ class CustodyRequest:
     invocation_id: str
 
     def __post_init__(self):
-        check(self.version == CUSTODY_VERSION and type(self.context) is JournalContext
-              and type(self.planned) is PlannedFixture and _hash(self.invocation_id), "invalid-custody-request")
+        check(self.version == CUSTODY_VERSION and type(self.planned) is planned_type_for(self.context)
+              and _hash(self.invocation_id), "invalid-custody-request")
 
 
 @dataclass(frozen=True, repr=False)
@@ -658,7 +688,7 @@ class ProtectedSourceCustodian(Protocol):
 
 def obtain_protected_inputs(custodian: ProtectedSourceCustodian, request, planned):
     """Validate bindings only; no source generation, storage or replay is performed."""
-    check(type(request) is CustodyRequest and request.planned == PlannedFixture.from_planned(planned)
+    check(type(request) is CustodyRequest and request.planned == planned_for(request.context, planned)
           and (request.context.config_sha256, request.context.plan_sha256) ==
           (planned.config_sha256, planned.plan_sha256), "custody-planning-conflict")
     try:

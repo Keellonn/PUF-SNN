@@ -15,12 +15,18 @@ The Quest 3 does not expose a physical PUF for this project. The PUF work is sim
 ## Start here
 
 - [Documentation and weekly reports](docs/README.md)
+- [Week 12 scientific implementation, qualification and execution decisions](docs/week12/README.md)
 - [Current study decisions and remaining work](docs/week10/week10-study-status.md)
 - [Results by week](results/README.md)
 - [Keegan's research log](docs/research-logs/keegan.md) and [Will's research log](docs/research-logs/will.md)
 - [Quest logger setup](src/quest-logger/README.md)
 
 ## Current checkpoint
+
+The correlated-noise experiment has current [implementation](docs/week12/final-experiment-implementation.md)
+and [execution](docs/week12/final-experiment-execution.md) references, subordinate
+to its proposed Week 11 scientific specification. Nonfinal qualification does
+not supply final scientific adoption, freeze or execution authorization.
 
 The [Week 11 technical review](docs/week11/README.md) adds a focus-loss stop
 safeguard and clarifies source replay, test counts, finalized metric replay and

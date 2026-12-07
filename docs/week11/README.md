@@ -8,6 +8,11 @@ It does not claim a completed Quest Link acquisition run or study authorization.
 - [Accepted source replay and partial-file handling](week11-source-replay-and-disposition.md)
 - [Test counts, finalized reproduction and historical timing labels](week11-evidence-and-timing.md)
 - [Results and read-only checks](../../results/week-11/keegan/technical-review-20261110-001/README.md)
+- [Proposed final correlated-noise scientific specification](week11-final-correlated-noise-study-specification-v1-proposed.md)
+- [Calibration selection and acknowledgment brief](week11-calibration-provenance-decision-brief-v1-proposed.md)
+- [Week 12 consolidated implementation, evidence and release decisions](../week12/README.md)
+- [Current final experiment implementation](../week12/final-experiment-implementation.md)
+- [Current researcher-controlled execution reference](../week12/final-experiment-execution.md)
 
 | Open item | Owner | Evidence needed to close it |
 |---|---|---|
@@ -18,6 +23,15 @@ It does not claim a completed Quest Link acquisition run or study authorization.
 | Source retention and interrupted motion files | PI with study team | Matching approved protocol/data plan and a verified restricted disposition workflow |
 
 ## Repeat the software checks
+
+For correlated-noise preparation/execution, use the
+[Week 12 execution reference](../week12/final-experiment-execution.md).
+Qualification-007 is retained nonfinal evidence; it is not an instruction to
+repeat qualification or permission to execute. Original engineering reports and
+terminal runbooks are locally archived outside Git. The broad acquisition checks
+below belong to this November 10 checkpoint and must not substitute for the
+guarded correlated-noise selection: inherited final `PlanTests` consumes reserved
+scheduling streams. This week's scientific specification remains authoritative.
 
 From the repository root in the existing documented Python environment:
 
@@ -41,7 +55,7 @@ Inspect the XML's actual pass/failure counts. A launched process is not a pass.
 The staff fixtures contain runtime visit codes and stay local. Public summaries
 use dates only; do not remove timestamps from historical evidence.
 
-Will owns the correlation specification and calibration provenance. Their
+Will owns the correlation specification and calibration acknowledgment. Their
 scientific conclusions are not changed or rerun here. Institutional Word drafts
 and training certificates stay outside public Git. No commit or push is part of
 this checkpoint's verification commands.

@@ -393,7 +393,7 @@ def summarize(records):
             {r.device_id: 1 for r in records if r.population_id != g}) for g in groups})
 
 
-def bootstrap(records, *, seed, unit="device", resamples=RESAMPLES):
+def bootstrap(records, *, seed, unit="device", resamples=RESAMPLES, additional_estimands=None):
     """Mathematical bootstrap engine; fixture seeds/counts are explicitly supplied.
 
     Production entry point fixes B=10000 and derives each seed from the plan.
@@ -405,6 +405,13 @@ def bootstrap(records, *, seed, unit="device", resamples=RESAMPLES):
     require(unit in ("device", "group"), "unknown bootstrap sampling unit")
     records = tuple(sorted(records, key=lambda r: r.device_id))
     point = estimands(records)
+    def extend(values, weights):
+        if additional_estimands is not None:
+            extra = additional_estimands(weights)
+            require(not set(extra) & set(values), "duplicate bootstrap estimand")
+            values.update(extra)
+        return values
+    extend(point, None)
     groups = defaultdict(list)
     for record in records:
         groups[record.population_id].append(record.device_id)
@@ -417,6 +424,7 @@ def bootstrap(records, *, seed, unit="device", resamples=RESAMPLES):
             counts = Counter(ids[rng.randrange(len(ids))] for _ in ids)
             weights = counts if unit == "device" else {d: w for g, w in counts.items() for d in groups[g]}
             draw = estimands(records, weights)
+            extend(draw, weights)
             for key, value in draw.items():
                 samples[key].append(value)
         performed = resamples
@@ -428,7 +436,8 @@ def bootstrap(records, *, seed, unit="device", resamples=RESAMPLES):
         intervals[key] = dict(estimate=point[key], lower=lower, upper=upper,
             defined_resamples=len(defined), undefined_resamples=performed-len(defined),
             degenerate=lower is not None and lower == upper,
-            unseen_events_limitation=bool("_frr:" in key and point[key] == 0))
+            unseen_events_limitation=bool(("_frr:" in key or key.startswith(("admission_failure:", "session_failure:", "retrieval_failure:")))
+                                         and point[key] == 0))
     return dict(status="mathematical-bootstrap-only", role="primary" if unit == "device" else "group-level-sensitivity",
         sampling_unit=unit, sampling_units=len(ids), seed=seed, resamples=resamples, performed_resamples=performed,
         algorithm="random.Random/MT19937; sorted IDs; N calls to randrange(N) per resample",

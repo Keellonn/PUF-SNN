@@ -1,0 +1,1551 @@
+{
+  "artificial-characterization": {
+    "version": "fixture-resource-characterization-v1",
+    "fixture_only": true,
+    "final_execution_authorized": false,
+    "reserved_scientific_attempts": 0,
+    "reserved_random_stream_draws": 0,
+    "scientific_operations": 0,
+    "artificial_bootstrap_seed": 919,
+    "measurements": [
+      {
+        "stage": "full_artificial_bindings",
+        "wall_seconds": 2.524464899997838,
+        "before": {
+          "working_set": 146587648,
+          "peak_working_set": 148529152,
+          "private_commit": 1386598400,
+          "peak_pagefile": 1388732416
+        },
+        "after": {
+          "working_set": 273252352,
+          "peak_working_set": 273252352,
+          "private_commit": 1515724800,
+          "peak_pagefile": 1515724800
+        }
+      },
+      {
+        "stage": "generic_schedule_index",
+        "wall_seconds": 37.99506979999933,
+        "before": {
+          "working_set": 273252352,
+          "peak_working_set": 273252352,
+          "private_commit": 1515724800,
+          "peak_pagefile": 1515724800
+        },
+        "after": {
+          "working_set": 321966080,
+          "peak_working_set": 334082048,
+          "private_commit": 1563836416,
+          "peak_pagefile": 1576771584
+        }
+      },
+      {
+        "stage": "deserialized_schedule_graph",
+        "wall_seconds": 2.1338926999997057,
+        "before": {
+          "working_set": 321966080,
+          "peak_working_set": 334082048,
+          "private_commit": 1563836416,
+          "peak_pagefile": 1576771584
+        },
+        "after": {
+          "working_set": 973701120,
+          "peak_working_set": 973701120,
+          "private_commit": 2217320448,
+          "peak_pagefile": 2217320448
+        }
+      },
+      {
+        "stage": "schedule_encoding_count",
+        "wall_seconds": 2.778014700001222,
+        "before": {
+          "working_set": 973701120,
+          "peak_working_set": 973701120,
+          "private_commit": 2217320448,
+          "peak_pagefile": 2217320448
+        },
+        "after": {
+          "working_set": 973709312,
+          "peak_working_set": 973709312,
+          "private_commit": 2217320448,
+          "peak_pagefile": 2217320448
+        }
+      },
+      {
+        "stage": "artificial_outcomes",
+        "wall_seconds": 1.7540936000004876,
+        "before": {
+          "working_set": 335130624,
+          "peak_working_set": 973713408,
+          "private_commit": 1577512960,
+          "peak_pagefile": 2217320448
+        },
+        "after": {
+          "working_set": 382652416,
+          "peak_working_set": 973713408,
+          "private_commit": 1624788992,
+          "peak_pagefile": 2217320448
+        }
+      },
+      {
+        "stage": "compact_reconciliation_bookkeeping_model",
+        "wall_seconds": 0.32044130000213045,
+        "before": {
+          "working_set": 382652416,
+          "peak_working_set": 973713408,
+          "private_commit": 1624788992,
+          "peak_pagefile": 2217320448
+        },
+        "after": {
+          "working_set": 460062720,
+          "peak_working_set": 973713408,
+          "private_commit": 1702682624,
+          "peak_pagefile": 2217320448
+        }
+      },
+      {
+        "stage": "actual_paired_records",
+        "wall_seconds": 0.15944759999911184,
+        "before": {
+          "working_set": 460070912,
+          "peak_working_set": 973713408,
+          "private_commit": 1702682624,
+          "peak_pagefile": 2217320448
+        },
+        "after": {
+          "working_set": 472129536,
+          "peak_working_set": 973713408,
+          "private_commit": 1714241536,
+          "peak_pagefile": 2217320448
+        }
+      },
+      {
+        "stage": "receipt_population_graph",
+        "wall_seconds": 0.21585179999965476,
+        "before": {
+          "working_set": 392601600,
+          "peak_working_set": 973713408,
+          "private_commit": 1634562048,
+          "peak_pagefile": 2217320448
+        },
+        "after": {
+          "working_set": 454512640,
+          "peak_working_set": 973713408,
+          "private_commit": 1696571392,
+          "peak_pagefile": 2217320448
+        }
+      },
+      {
+        "stage": "receipt_population_encoding_count",
+        "wall_seconds": 1.0551975000016682,
+        "before": {
+          "working_set": 454512640,
+          "peak_working_set": 973713408,
+          "private_commit": 1696571392,
+          "peak_pagefile": 2217320448
+        },
+        "after": {
+          "working_set": 454516736,
+          "peak_working_set": 973713408,
+          "private_commit": 1696571392,
+          "peak_pagefile": 2217320448
+        }
+      },
+      {
+        "stage": "actual_artificial_summary",
+        "wall_seconds": 0.0668035000016971,
+        "before": {
+          "working_set": 260935680,
+          "peak_working_set": 973713408,
+          "private_commit": 1501376512,
+          "peak_pagefile": 2217320448
+        },
+        "after": {
+          "working_set": 259649536,
+          "peak_working_set": 973713408,
+          "private_commit": 1499881472,
+          "peak_pagefile": 2217320448
+        }
+      },
+      {
+        "stage": "actual_artificial_bootstrap_device",
+        "wall_seconds": 4.7455837999987125,
+        "before": {
+          "working_set": 259649536,
+          "peak_working_set": 973713408,
+          "private_commit": 1499881472,
+          "peak_pagefile": 2217320448
+        },
+        "after": {
+          "working_set": 260784128,
+          "peak_working_set": 973713408,
+          "private_commit": 1502191616,
+          "peak_pagefile": 2217320448
+        }
+      },
+      {
+        "stage": "actual_artificial_bootstrap_group",
+        "wall_seconds": 4.021577499999694,
+        "before": {
+          "working_set": 260784128,
+          "peak_working_set": 973713408,
+          "private_commit": 1502191616,
+          "peak_pagefile": 2217320448
+        },
+        "after": {
+          "working_set": 263901184,
+          "peak_working_set": 973713408,
+          "private_commit": 1504346112,
+          "peak_pagefile": 2217320448
+        }
+      }
+    ],
+    "schedule_array_bytes": 214210361,
+    "bookkeeping_counts": [
+      108000,
+      108000,
+      108000,
+      108000,
+      72000
+    ],
+    "devices": 120,
+    "attempts": 108000,
+    "receipt_population_array_bytes": 89489291,
+    "device_bootstrap": {
+      "performed": 10000,
+      "sampling_units": 120,
+      "metrics": 20
+    },
+    "group_bootstrap": {
+      "performed": 10000,
+      "sampling_units": 20,
+      "metrics": 20
+    },
+    "summary_bytes": 459171,
+    "checkpoint_counts": [
+      {
+        "attempts": 108000,
+        "capacity": 256,
+        "segments": 422,
+        "prefix_attempt_visits": 22848736,
+        "incremental_attempt_visits": 108000,
+        "prefix_head_entries": 89253
+      },
+      {
+        "attempts": 108000,
+        "capacity": 512,
+        "segments": 211,
+        "prefix_attempt_visits": 11451360,
+        "incremental_attempt_visits": 108000,
+        "prefix_head_entries": 22366
+      },
+      {
+        "attempts": 108000,
+        "capacity": 1024,
+        "segments": 106,
+        "prefix_attempt_visits": 5806560,
+        "incremental_attempt_visits": 108000,
+        "prefix_head_entries": 5671
+      },
+      {
+        "attempts": 108000,
+        "capacity": 2048,
+        "segments": 53,
+        "prefix_attempt_visits": 2930144,
+        "incremental_attempt_visits": 108000,
+        "prefix_head_entries": 1431
+      },
+      {
+        "attempts": 108000,
+        "capacity": 4096,
+        "segments": 27,
+        "prefix_attempt_visits": 1545696,
+        "incremental_attempt_visits": 108000,
+        "prefix_head_entries": 378
+      }
+    ],
+    "limitations": [
+      "Artificial metadata: generic index is not a final plan or authorization",
+      "Bookkeeping allocation model is not complete reconciliation or its timing",
+      "No enrollment, trial, filesystem-throughput or final receipt acceptance measurement",
+      "Native OS memory samples/high-water counters, not a proven upper bound",
+      "4 GiB / 600 s checks occur between stages, not hard kernel limits"
+    ],
+    "elapsed_seconds": 59.37627659999998,
+    "executable": "C:\\PUF+SNN_SharedRepo\\PUF-SNN\\.venv\\Scripts\\python.exe",
+    "python": "3.12.4 (tags/v3.12.4:8e8a4ba, Jun  6 2024, 19:30:16) [MSC v.1940 64 bit (AMD64)]",
+    "source_sha256": {
+      "tools/characterize_shared_noise_resources_v1.py": "7cf3484b518ea16bd893186fdc54635091c4e3273f987f5e45dbb9a5e7562ae9",
+      "tools/run_shared_noise_guarded_regressions_v1.py": "2dd9f7957a45d8de7122ae6d9c1d266019a0f42e9ca9dc3c9a0f9a78300e570f",
+      "src/python/puf_snn/experiments/shared_noise_final_reconciliation_v1.py": "c66d53cc41dc7a21f9fe3549d4a1f76817d2b0453adf328eb814aff9d248528c",
+      "src/python/puf_snn/experiments/shared_noise_final_analysis_v1.py": "8078f9f3a2cb9335e558233c42820471e326d875181de0a647bd9b69fee61451"
+    }
+  },
+  "artificial-characterization-v2": {
+    "version": "fixture-resource-characterization-v1",
+    "fixture_only": true,
+    "final_execution_authorized": false,
+    "reserved_scientific_attempts": 0,
+    "reserved_random_stream_draws": 0,
+    "scientific_operations": 0,
+    "artificial_bootstrap_seed": 919,
+    "measurements": [
+      {
+        "stage": "full_artificial_bindings",
+        "wall_seconds": 2.521281600002112,
+        "before": {
+          "working_set": 148570112,
+          "peak_working_set": 148570112,
+          "private_commit": 1388707840,
+          "peak_pagefile": 1388707840
+        },
+        "after": {
+          "working_set": 272949248,
+          "peak_working_set": 272949248,
+          "private_commit": 1515433984,
+          "peak_pagefile": 1515433984
+        }
+      },
+      {
+        "stage": "generic_schedule_index",
+        "wall_seconds": 37.43803200000184,
+        "before": {
+          "working_set": 272953344,
+          "peak_working_set": 272953344,
+          "private_commit": 1515433984,
+          "peak_pagefile": 1515433984
+        },
+        "after": {
+          "working_set": 321654784,
+          "peak_working_set": 333725696,
+          "private_commit": 1563537408,
+          "peak_pagefile": 1576419328
+        }
+      },
+      {
+        "stage": "deserialized_schedule_graph",
+        "wall_seconds": 2.259493300000031,
+        "before": {
+          "working_set": 321654784,
+          "peak_working_set": 333725696,
+          "private_commit": 1563537408,
+          "peak_pagefile": 1576419328
+        },
+        "after": {
+          "working_set": 973381632,
+          "peak_working_set": 973381632,
+          "private_commit": 2217025536,
+          "peak_pagefile": 2217025536
+        }
+      },
+      {
+        "stage": "schedule_encoding_count",
+        "wall_seconds": 2.8232744000015373,
+        "before": {
+          "working_set": 973381632,
+          "peak_working_set": 973381632,
+          "private_commit": 2217025536,
+          "peak_pagefile": 2217025536
+        },
+        "after": {
+          "working_set": 973389824,
+          "peak_working_set": 973389824,
+          "private_commit": 2217025536,
+          "peak_pagefile": 2217025536
+        }
+      },
+      {
+        "stage": "actual_schedule_canonical_buffer",
+        "wall_seconds": 0.8229011999974318,
+        "before": {
+          "working_set": 973389824,
+          "peak_working_set": 973389824,
+          "private_commit": 2217025536,
+          "peak_pagefile": 2217025536
+        },
+        "after": {
+          "working_set": 1188937728,
+          "peak_working_set": 1403146240,
+          "private_commit": 2432978944,
+          "peak_pagefile": 2647695360
+        }
+      },
+      {
+        "stage": "actual_schedule_parse_with_original_graph_live",
+        "wall_seconds": 1.444804300001124,
+        "before": {
+          "working_set": 1188941824,
+          "peak_working_set": 1403146240,
+          "private_commit": 2432978944,
+          "peak_pagefile": 2647695360
+        },
+        "after": {
+          "working_set": 1664454656,
+          "peak_working_set": 1878663168,
+          "private_commit": 2909966336,
+          "peak_pagefile": 3124592640
+        }
+      },
+      {
+        "stage": "artificial_outcomes",
+        "wall_seconds": 1.7658799000018917,
+        "before": {
+          "working_set": 337702912,
+          "peak_working_set": 1878663168,
+          "private_commit": 1580658688,
+          "peak_pagefile": 3124592640
+        },
+        "after": {
+          "working_set": 383741952,
+          "peak_working_set": 1878663168,
+          "private_commit": 1625833472,
+          "peak_pagefile": 3124592640
+        }
+      },
+      {
+        "stage": "compact_reconciliation_bookkeeping_model",
+        "wall_seconds": 0.31538889999865205,
+        "before": {
+          "working_set": 383741952,
+          "peak_working_set": 1878663168,
+          "private_commit": 1625833472,
+          "peak_pagefile": 3124592640
+        },
+        "after": {
+          "working_set": 460230656,
+          "peak_working_set": 1878663168,
+          "private_commit": 1702662144,
+          "peak_pagefile": 3124592640
+        }
+      },
+      {
+        "stage": "actual_paired_records",
+        "wall_seconds": 0.17276789999959874,
+        "before": {
+          "working_set": 460230656,
+          "peak_working_set": 1878663168,
+          "private_commit": 1702662144,
+          "peak_pagefile": 3124592640
+        },
+        "after": {
+          "working_set": 472207360,
+          "peak_working_set": 1878663168,
+          "private_commit": 1714225152,
+          "peak_pagefile": 3124592640
+        }
+      },
+      {
+        "stage": "receipt_population_graph",
+        "wall_seconds": 0.21758439999757684,
+        "before": {
+          "working_set": 392675328,
+          "peak_working_set": 1878663168,
+          "private_commit": 1634549760,
+          "peak_pagefile": 3124592640
+        },
+        "after": {
+          "working_set": 454545408,
+          "peak_working_set": 1878663168,
+          "private_commit": 1696530432,
+          "peak_pagefile": 3124592640
+        }
+      },
+      {
+        "stage": "receipt_population_encoding_count",
+        "wall_seconds": 1.0405274999975518,
+        "before": {
+          "working_set": 454549504,
+          "peak_working_set": 1878663168,
+          "private_commit": 1696530432,
+          "peak_pagefile": 3124592640
+        },
+        "after": {
+          "working_set": 454557696,
+          "peak_working_set": 1878663168,
+          "private_commit": 1696530432,
+          "peak_pagefile": 3124592640
+        }
+      },
+      {
+        "stage": "actual_population_canonical_buffer",
+        "wall_seconds": 0.3376602999996976,
+        "before": {
+          "working_set": 454557696,
+          "peak_working_set": 1878663168,
+          "private_commit": 1696530432,
+          "peak_pagefile": 3124592640
+        },
+        "after": {
+          "working_set": 544051200,
+          "peak_working_set": 1878663168,
+          "private_commit": 1786195968,
+          "peak_pagefile": 3124592640
+        }
+      },
+      {
+        "stage": "first_population_parse",
+        "wall_seconds": 0.39431429999967804,
+        "before": {
+          "working_set": 544055296,
+          "peak_working_set": 1878663168,
+          "private_commit": 1786195968,
+          "peak_pagefile": 3124592640
+        },
+        "after": {
+          "working_set": 733331456,
+          "peak_working_set": 1878663168,
+          "private_commit": 1976332288,
+          "peak_pagefile": 3124592640
+        }
+      },
+      {
+        "stage": "second_population_parse_with_first_live",
+        "wall_seconds": 0.3913871000004292,
+        "before": {
+          "working_set": 733331456,
+          "peak_working_set": 1878663168,
+          "private_commit": 1976332288,
+          "peak_pagefile": 3124592640
+        },
+        "after": {
+          "working_set": 923025408,
+          "peak_working_set": 1878663168,
+          "private_commit": 2166484992,
+          "peak_pagefile": 3124592640
+        }
+      },
+      {
+        "stage": "two_population_equality",
+        "wall_seconds": 0.04351929999756976,
+        "before": {
+          "working_set": 923025408,
+          "peak_working_set": 1878663168,
+          "private_commit": 2166484992,
+          "peak_pagefile": 3124592640
+        },
+        "after": {
+          "working_set": 923037696,
+          "peak_working_set": 1878663168,
+          "private_commit": 2166484992,
+          "peak_pagefile": 3124592640
+        }
+      },
+      {
+        "stage": "actual_artificial_summary",
+        "wall_seconds": 0.06390249999822117,
+        "before": {
+          "working_set": 266878976,
+          "peak_working_set": 1878663168,
+          "private_commit": 1507840000,
+          "peak_pagefile": 3124592640
+        },
+        "after": {
+          "working_set": 266903552,
+          "peak_working_set": 1878663168,
+          "private_commit": 1507840000,
+          "peak_pagefile": 3124592640
+        }
+      },
+      {
+        "stage": "actual_artificial_bootstrap_device",
+        "wall_seconds": 4.68895280000288,
+        "before": {
+          "working_set": 266903552,
+          "peak_working_set": 1878663168,
+          "private_commit": 1507840000,
+          "peak_pagefile": 3124592640
+        },
+        "after": {
+          "working_set": 269205504,
+          "peak_working_set": 1878663168,
+          "private_commit": 1510813696,
+          "peak_pagefile": 3124592640
+        }
+      },
+      {
+        "stage": "actual_artificial_bootstrap_group",
+        "wall_seconds": 4.034439000002749,
+        "before": {
+          "working_set": 269205504,
+          "peak_working_set": 1878663168,
+          "private_commit": 1510813696,
+          "peak_pagefile": 3124592640
+        },
+        "after": {
+          "working_set": 268652544,
+          "peak_working_set": 1878663168,
+          "private_commit": 1510154240,
+          "peak_pagefile": 3124592640
+        }
+      }
+    ],
+    "schedule_array_bytes": 214210361,
+    "bookkeeping_counts": [
+      108000,
+      108000,
+      108000,
+      108000,
+      72000
+    ],
+    "devices": 120,
+    "attempts": 108000,
+    "receipt_population_array_bytes": 89489291,
+    "device_bootstrap": {
+      "performed": 10000,
+      "sampling_units": 120,
+      "metrics": 20
+    },
+    "group_bootstrap": {
+      "performed": 10000,
+      "sampling_units": 20,
+      "metrics": 20
+    },
+    "summary_bytes": 459171,
+    "checkpoint_counts": [
+      {
+        "attempts": 108000,
+        "capacity": 256,
+        "segments": 422,
+        "prefix_attempt_visits": 22848736,
+        "incremental_attempt_visits": 108000,
+        "prefix_head_entries": 89253
+      },
+      {
+        "attempts": 108000,
+        "capacity": 512,
+        "segments": 211,
+        "prefix_attempt_visits": 11451360,
+        "incremental_attempt_visits": 108000,
+        "prefix_head_entries": 22366
+      },
+      {
+        "attempts": 108000,
+        "capacity": 1024,
+        "segments": 106,
+        "prefix_attempt_visits": 5806560,
+        "incremental_attempt_visits": 108000,
+        "prefix_head_entries": 5671
+      },
+      {
+        "attempts": 108000,
+        "capacity": 2048,
+        "segments": 53,
+        "prefix_attempt_visits": 2930144,
+        "incremental_attempt_visits": 108000,
+        "prefix_head_entries": 1431
+      },
+      {
+        "attempts": 108000,
+        "capacity": 4096,
+        "segments": 27,
+        "prefix_attempt_visits": 1545696,
+        "incremental_attempt_visits": 108000,
+        "prefix_head_entries": 378
+      }
+    ],
+    "limitations": [
+      "Artificial metadata: generic index is not a final plan or authorization",
+      "Bookkeeping allocation model is not complete reconciliation or its timing",
+      "No enrollment, trial, filesystem-throughput or final receipt acceptance measurement",
+      "Native OS memory samples/high-water counters, not a proven upper bound",
+      "4 GiB / 600 s checks occur between stages, not hard kernel limits"
+    ],
+    "elapsed_seconds": 63.33796390000134,
+    "executable": "C:\\PUF+SNN_SharedRepo\\PUF-SNN\\.venv\\Scripts\\python.exe",
+    "python": "3.12.4 (tags/v3.12.4:8e8a4ba, Jun  6 2024, 19:30:16) [MSC v.1940 64 bit (AMD64)]",
+    "source_sha256": {
+      "tools/characterize_shared_noise_resources_v1.py": "f7670d7e1b7884e8b0deb8a7a6c1758960cc542fc1eb348ccae3b0e91014afb7",
+      "tools/run_shared_noise_guarded_regressions_v1.py": "2dd9f7957a45d8de7122ae6d9c1d266019a0f42e9ca9dc3c9a0f9a78300e570f",
+      "src/python/puf_snn/experiments/shared_noise_final_reconciliation_v1.py": "c66d53cc41dc7a21f9fe3549d4a1f76817d2b0453adf328eb814aff9d248528c",
+      "src/python/puf_snn/experiments/shared_noise_final_analysis_v1.py": "8078f9f3a2cb9335e558233c42820471e326d875181de0a647bd9b69fee61451"
+    }
+  },
+  "artificial-characterization-final": {
+    "version": "fixture-resource-characterization-v1",
+    "fixture_only": true,
+    "final_execution_authorized": false,
+    "reserved_scientific_attempts": 0,
+    "reserved_random_stream_draws": 0,
+    "scientific_operations": 0,
+    "artificial_bootstrap_seed": 919,
+    "measurements": [
+      {
+        "stage": "full_artificial_bindings",
+        "wall_seconds": 2.4949238000008336,
+        "before": {
+          "working_set": 146960384,
+          "peak_working_set": 148832256,
+          "private_commit": 1387298816,
+          "peak_pagefile": 1389334528
+        },
+        "after": {
+          "working_set": 273666048,
+          "peak_working_set": 273666048,
+          "private_commit": 1516453888,
+          "peak_pagefile": 1516453888
+        }
+      },
+      {
+        "stage": "generic_schedule_index",
+        "wall_seconds": 37.40100700000039,
+        "before": {
+          "working_set": 273670144,
+          "peak_working_set": 273670144,
+          "private_commit": 1516453888,
+          "peak_pagefile": 1516453888
+        },
+        "after": {
+          "working_set": 322248704,
+          "peak_working_set": 334295040,
+          "private_commit": 1564561408,
+          "peak_pagefile": 1577504768
+        }
+      },
+      {
+        "stage": "deserialized_schedule_graph",
+        "wall_seconds": 2.1648026000002574,
+        "before": {
+          "working_set": 322248704,
+          "peak_working_set": 334295040,
+          "private_commit": 1564561408,
+          "peak_pagefile": 1577504768
+        },
+        "after": {
+          "working_set": 974102528,
+          "peak_working_set": 974102528,
+          "private_commit": 2218045440,
+          "peak_pagefile": 2218045440
+        }
+      },
+      {
+        "stage": "schedule_encoding_count",
+        "wall_seconds": 2.7833829000010155,
+        "before": {
+          "working_set": 974102528,
+          "peak_working_set": 974102528,
+          "private_commit": 2218045440,
+          "peak_pagefile": 2218045440
+        },
+        "after": {
+          "working_set": 974110720,
+          "peak_working_set": 974110720,
+          "private_commit": 2218045440,
+          "peak_pagefile": 2218045440
+        }
+      },
+      {
+        "stage": "actual_schedule_canonical_buffer",
+        "wall_seconds": 0.7934620000014547,
+        "before": {
+          "working_set": 974110720,
+          "peak_working_set": 974110720,
+          "private_commit": 2218045440,
+          "peak_pagefile": 2218045440
+        },
+        "after": {
+          "working_set": 1189642240,
+          "peak_working_set": 1403850752,
+          "private_commit": 2433994752,
+          "peak_pagefile": 2648698880
+        }
+      },
+      {
+        "stage": "actual_schedule_parse_with_original_graph_live",
+        "wall_seconds": 1.4317898999979661,
+        "before": {
+          "working_set": 1189646336,
+          "peak_working_set": 1403850752,
+          "private_commit": 2433994752,
+          "peak_pagefile": 2648698880
+        },
+        "after": {
+          "working_set": 1665150976,
+          "peak_working_set": 1879359488,
+          "private_commit": 2910982144,
+          "peak_pagefile": 3125612544
+        }
+      },
+      {
+        "stage": "artificial_outcomes",
+        "wall_seconds": 1.7497244000005594,
+        "before": {
+          "working_set": 338399232,
+          "peak_working_set": 1879359488,
+          "private_commit": 1581666304,
+          "peak_pagefile": 3125612544
+        },
+        "after": {
+          "working_set": 384610304,
+          "peak_working_set": 1879359488,
+          "private_commit": 1626832896,
+          "peak_pagefile": 3125612544
+        }
+      },
+      {
+        "stage": "compact_reconciliation_bookkeeping_model",
+        "wall_seconds": 0.3136938000025111,
+        "before": {
+          "working_set": 384610304,
+          "peak_working_set": 1879359488,
+          "private_commit": 1626832896,
+          "peak_pagefile": 3125612544
+        },
+        "after": {
+          "working_set": 461025280,
+          "peak_working_set": 1879359488,
+          "private_commit": 1703669760,
+          "peak_pagefile": 3125612544
+        }
+      },
+      {
+        "stage": "actual_paired_records",
+        "wall_seconds": 0.15557859999898938,
+        "before": {
+          "working_set": 461025280,
+          "peak_working_set": 1879359488,
+          "private_commit": 1703669760,
+          "peak_pagefile": 3125612544
+        },
+        "after": {
+          "working_set": 472985600,
+          "peak_working_set": 1879359488,
+          "private_commit": 1715232768,
+          "peak_pagefile": 3125612544
+        }
+      },
+      {
+        "stage": "receipt_population_graph",
+        "wall_seconds": 0.2183353000000352,
+        "before": {
+          "working_set": 393453568,
+          "peak_working_set": 1879359488,
+          "private_commit": 1635549184,
+          "peak_pagefile": 3125612544
+        },
+        "after": {
+          "working_set": 455245824,
+          "peak_working_set": 1879359488,
+          "private_commit": 1697533952,
+          "peak_pagefile": 3125612544
+        }
+      },
+      {
+        "stage": "receipt_population_encoding_count",
+        "wall_seconds": 1.0395812999995542,
+        "before": {
+          "working_set": 455249920,
+          "peak_working_set": 1879359488,
+          "private_commit": 1697533952,
+          "peak_pagefile": 3125612544
+        },
+        "after": {
+          "working_set": 455258112,
+          "peak_working_set": 1879359488,
+          "private_commit": 1697533952,
+          "peak_pagefile": 3125612544
+        }
+      },
+      {
+        "stage": "actual_population_canonical_buffer",
+        "wall_seconds": 0.340715000002092,
+        "before": {
+          "working_set": 455258112,
+          "peak_working_set": 1879359488,
+          "private_commit": 1697533952,
+          "peak_pagefile": 3125612544
+        },
+        "after": {
+          "working_set": 544747520,
+          "peak_working_set": 1879359488,
+          "private_commit": 1787195392,
+          "peak_pagefile": 3125612544
+        }
+      },
+      {
+        "stage": "first_population_parse",
+        "wall_seconds": 0.3948878000010154,
+        "before": {
+          "working_set": 544751616,
+          "peak_working_set": 1879359488,
+          "private_commit": 1787195392,
+          "peak_pagefile": 3125612544
+        },
+        "after": {
+          "working_set": 734040064,
+          "peak_working_set": 1879359488,
+          "private_commit": 1977348096,
+          "peak_pagefile": 3125612544
+        }
+      },
+      {
+        "stage": "second_population_parse_with_first_live",
+        "wall_seconds": 0.3932559000022593,
+        "before": {
+          "working_set": 734040064,
+          "peak_working_set": 1879359488,
+          "private_commit": 1977348096,
+          "peak_pagefile": 3125612544
+        },
+        "after": {
+          "working_set": 923738112,
+          "peak_working_set": 1879359488,
+          "private_commit": 2167504896,
+          "peak_pagefile": 3125612544
+        }
+      },
+      {
+        "stage": "two_population_equality",
+        "wall_seconds": 0.03793990000121994,
+        "before": {
+          "working_set": 923742208,
+          "peak_working_set": 1879359488,
+          "private_commit": 2167504896,
+          "peak_pagefile": 3125612544
+        },
+        "after": {
+          "working_set": 923750400,
+          "peak_working_set": 1879359488,
+          "private_commit": 2167504896,
+          "peak_pagefile": 3125612544
+        }
+      },
+      {
+        "stage": "actual_artificial_summary",
+        "wall_seconds": 0.062348300001758616,
+        "before": {
+          "working_set": 265076736,
+          "peak_working_set": 1879359488,
+          "private_commit": 1507082240,
+          "peak_pagefile": 3125612544
+        },
+        "after": {
+          "working_set": 263991296,
+          "peak_working_set": 1879359488,
+          "private_commit": 1504952320,
+          "peak_pagefile": 3125612544
+        }
+      },
+      {
+        "stage": "actual_artificial_bootstrap_device",
+        "wall_seconds": 4.699561500001437,
+        "before": {
+          "working_set": 263991296,
+          "peak_working_set": 1879359488,
+          "private_commit": 1504952320,
+          "peak_pagefile": 3125612544
+        },
+        "after": {
+          "working_set": 267395072,
+          "peak_working_set": 1879359488,
+          "private_commit": 1509494784,
+          "peak_pagefile": 3125612544
+        }
+      },
+      {
+        "stage": "actual_artificial_bootstrap_group",
+        "wall_seconds": 4.014080799999647,
+        "before": {
+          "working_set": 267395072,
+          "peak_working_set": 1879359488,
+          "private_commit": 1509494784,
+          "peak_pagefile": 3125612544
+        },
+        "after": {
+          "working_set": 266715136,
+          "peak_working_set": 1879359488,
+          "private_commit": 1507901440,
+          "peak_pagefile": 3125612544
+        }
+      }
+    ],
+    "schedule_array_bytes": 214210361,
+    "bookkeeping_counts": [
+      108000,
+      108000,
+      108000,
+      108000,
+      72000
+    ],
+    "devices": 120,
+    "attempts": 108000,
+    "receipt_population_array_bytes": 89489291,
+    "device_bootstrap": {
+      "performed": 10000,
+      "sampling_units": 120,
+      "metrics": 20
+    },
+    "group_bootstrap": {
+      "performed": 10000,
+      "sampling_units": 20,
+      "metrics": 20
+    },
+    "summary_bytes": 459171,
+    "checkpoint_counts": [
+      {
+        "attempts": 108000,
+        "capacity": 256,
+        "segments": 422,
+        "prefix_attempt_visits": 22848736,
+        "incremental_attempt_visits": 108000,
+        "prefix_head_entries": 89253
+      },
+      {
+        "attempts": 108000,
+        "capacity": 512,
+        "segments": 211,
+        "prefix_attempt_visits": 11451360,
+        "incremental_attempt_visits": 108000,
+        "prefix_head_entries": 22366
+      },
+      {
+        "attempts": 108000,
+        "capacity": 1024,
+        "segments": 106,
+        "prefix_attempt_visits": 5806560,
+        "incremental_attempt_visits": 108000,
+        "prefix_head_entries": 5671
+      },
+      {
+        "attempts": 108000,
+        "capacity": 2048,
+        "segments": 53,
+        "prefix_attempt_visits": 2930144,
+        "incremental_attempt_visits": 108000,
+        "prefix_head_entries": 1431
+      },
+      {
+        "attempts": 108000,
+        "capacity": 4096,
+        "segments": 27,
+        "prefix_attempt_visits": 1545696,
+        "incremental_attempt_visits": 108000,
+        "prefix_head_entries": 378
+      }
+    ],
+    "limitations": [
+      "Artificial metadata: generic index is not a final plan or authorization",
+      "Bookkeeping allocation model is not complete reconciliation or its timing",
+      "No enrollment, trial, filesystem-throughput or final receipt acceptance measurement",
+      "Native OS memory samples/high-water counters, not a proven upper bound",
+      "4 GiB / 600 s checks occur between stages, not hard kernel limits"
+    ],
+    "elapsed_seconds": 62.966864400001214,
+    "executable": "C:\\PUF+SNN_SharedRepo\\PUF-SNN\\.venv\\Scripts\\python.exe",
+    "python": "3.12.4 (tags/v3.12.4:8e8a4ba, Jun  6 2024, 19:30:16) [MSC v.1940 64 bit (AMD64)]",
+    "source_sha256": {
+      "tools/characterize_shared_noise_resources_v1.py": "fc13afcb962d37916ac5a8ddce202986f88aa9592f416c5141edf395d39af91d",
+      "tools/run_shared_noise_guarded_regressions_v1.py": "2dd9f7957a45d8de7122ae6d9c1d266019a0f42e9ca9dc3c9a0f9a78300e570f",
+      "src/python/puf_snn/experiments/shared_noise_final_reconciliation_v1.py": "c66d53cc41dc7a21f9fe3549d4a1f76817d2b0453adf328eb814aff9d248528c",
+      "src/python/puf_snn/experiments/shared_noise_final_analysis_v1.py": "8078f9f3a2cb9335e558233c42820471e326d875181de0a647bd9b69fee61451"
+    }
+  },
+  "budget-calculations": {
+    "linear_complete_path_without_checkpoints_seconds": 41742.47291999709,
+    "linear_attempt_seconds": 7985.196840007848,
+    "linear_seal_seconds": 3098.021999999037,
+    "linear_verifier1_seconds": 12001.263180001117,
+    "linear_verifier2_seconds": 11957.2696800009,
+    "linear_acceptance_seconds": 3411.6534599997976,
+    "linear_residual_seconds": 3289.0677599883657,
+    "writer_per_prefix_visit_seconds": 0.012918574166673755,
+    "retention_per_prefix_visit_seconds": 0.010722779833352736,
+    "retention_fixed_per_process_seconds": 1.5276174899983697,
+    "fresh_full_index_seconds": 37.43803200000184,
+    "current_unpadded_seconds": 320728.8461536201,
+    "current_2x_days": 7.424278846148613,
+    "proposed_incremental_unpadded_seconds": 44694.470123879604,
+    "proposed_incremental_2x_hours": 24.830261179933114,
+    "capacity_scenarios": [
+      {
+        "capacity": 256,
+        "segments": 422,
+        "visits": 22848736,
+        "illustrative_unpadded_seconds": 598399.9988834156,
+        "illustrative_2x_days": 13.851851826004992
+      },
+      {
+        "capacity": 512,
+        "segments": 211,
+        "visits": 11451360,
+        "illustrative_unpadded_seconds": 320728.8461536201,
+        "illustrative_2x_days": 7.424278846148613
+      },
+      {
+        "capacity": 1024,
+        "segments": 106,
+        "visits": 5806560,
+        "illustrative_unpadded_seconds": 183186.7378978207,
+        "illustrative_2x_days": 4.240433747634739
+      },
+      {
+        "capacity": 2048,
+        "segments": 53,
+        "visits": 2930144,
+        "illustrative_unpadded_seconds": 113119.18956751062,
+        "illustrative_2x_days": 2.6184997585071903
+      },
+      {
+        "capacity": 4096,
+        "segments": 27,
+        "visits": 1545696,
+        "illustrative_unpadded_seconds": 79375.85741814198,
+        "illustrative_2x_days": 1.8374041069014349
+      }
+    ]
+  },
+  "evidence-review": {
+    "review": [
+      {
+        "run": "demo18",
+        "accepted": true,
+        "attempts": 18,
+        "final_analysis_eligible": false,
+        "population_matches": true,
+        "first_pid": 31832,
+        "second_pid": 4620,
+        "reserved_attempts": 0,
+        "reserved_bootstrap_draws": 0,
+        "work": {
+          "enrollment_check_decodes": 1,
+          "helper_regenerations": 1,
+          "protocol_attempts": 18,
+          "reference_regenerations": 1,
+          "replay_decodes": 12,
+          "source_readings": 24
+        },
+        "source_id": "e4cf36c0293edbcaf80497d728404f7f38f9840050d3c68ed344b516cd1be719"
+      },
+      {
+        "run": "demo180",
+        "accepted": true,
+        "attempts": 180,
+        "final_analysis_eligible": false,
+        "population_matches": true,
+        "first_pid": 31780,
+        "second_pid": 24128,
+        "reserved_attempts": 0,
+        "reserved_bootstrap_draws": 0,
+        "work": {
+          "enrollment_check_decodes": 1,
+          "helper_regenerations": 1,
+          "protocol_attempts": 180,
+          "reference_regenerations": 1,
+          "replay_decodes": 120,
+          "source_readings": 240
+        },
+        "source_id": "e4cf36c0293edbcaf80497d728404f7f38f9840050d3c68ed344b516cd1be719"
+      }
+    ],
+    "hashes": [
+      {
+        "path": "terminal.txt",
+        "sha256": "8b21507ecfced86853a7bf415253c1cdb6fa2bfb317384c077594199827dfb1d"
+      },
+      {
+        "path": "host.json",
+        "sha256": "00632e92f40a79a9cfa759a23b3841f8be3db26faf55be0f8df5e2c09a850595"
+      },
+      {
+        "path": "preflight/preflight.json",
+        "sha256": "c427ac695ca12bc5d857e8e3e2bd0a2adc7594ec352fbb9ef867171f1fa9be87"
+      },
+      {
+        "path": "resource-scenario.json",
+        "sha256": "66799325b81313509b1311e3a3a809597a9179c9131fe1aa7186e97a71754bd6"
+      },
+      {
+        "path": "demo18-control/supervision.json",
+        "sha256": "0bbc3a2fd947e6d68e777c36037e8f6b88973282c1ae68279bea2a7d8d203141"
+      },
+      {
+        "path": "demo180-control/supervision.json",
+        "sha256": "16ee6ab9c95b328d950271db6fb75c2483dcf60305d153f87b4bf1ee19a3eb3b"
+      },
+      {
+        "path": "demo18/windows-summary.json",
+        "sha256": "e6606e2fa58ac998df31423aa1500d138e1ac7cf4b328ea1e77d2090341aca88"
+      },
+      {
+        "path": "demo18/nonfinal-acceptance.json",
+        "sha256": "5f3d88f44ffa7954868136173d457587af230a66365eb51798b566d4e32e025b"
+      },
+      {
+        "path": "demo18/pass-1.json",
+        "sha256": "0ae7002d3eb3120e90ec474b83999c6bdbf66306ce75f75ad086f5ed54c249ab"
+      },
+      {
+        "path": "demo18/pass-2.json",
+        "sha256": "5fa4146dba8afda60eb1ecc1344beabb2bf77bfef6fb68a883cfea24cd4699a4"
+      },
+      {
+        "path": "demo180/windows-summary.json",
+        "sha256": "b33ffc662ff0bc04d089983bd2a6470c8f3a03ce12922a845159d3e04df2fb01"
+      },
+      {
+        "path": "demo180/nonfinal-acceptance.json",
+        "sha256": "f61a3f85104ec24b7810bd143286b2b4f322df5d6821bd88a99d109361f0e794"
+      },
+      {
+        "path": "demo180/pass-1.json",
+        "sha256": "b9d79c2de87a0914df0a93e2ba4145f80608729376c3db3625214b36aa137420"
+      },
+      {
+        "path": "demo180/pass-2.json",
+        "sha256": "304c0972080fbcefc88d8877932d7cbd3fbafcfd60b9840ed10a699c5a4aa936"
+      }
+    ],
+    "storage": [
+      {
+        "run": "demo18",
+        "group": "other",
+        "files": 15,
+        "logical_bytes": 103063,
+        "rounded_4k_bytes": 151552
+      },
+      {
+        "run": "demo18",
+        "group": "segments",
+        "files": 60,
+        "logical_bytes": 347258,
+        "rounded_4k_bytes": 499712
+      },
+      {
+        "run": "demo18",
+        "group": "source_snapshot",
+        "files": 51,
+        "logical_bytes": 634097,
+        "rounded_4k_bytes": 749568
+      },
+      {
+        "run": "demo18",
+        "group": "progress",
+        "files": 18,
+        "logical_bytes": 3241,
+        "rounded_4k_bytes": 73728
+      },
+      {
+        "run": "demo18",
+        "group": "protected",
+        "files": 55,
+        "logical_bytes": 278172,
+        "rounded_4k_bytes": 450560
+      },
+      {
+        "run": "demo180",
+        "group": "other",
+        "files": 17,
+        "logical_bytes": 740762,
+        "rounded_4k_bytes": 790528
+      },
+      {
+        "run": "demo180",
+        "group": "segments",
+        "files": 549,
+        "logical_bytes": 3451981,
+        "rounded_4k_bytes": 4829184
+      },
+      {
+        "run": "demo180",
+        "group": "source_snapshot",
+        "files": 51,
+        "logical_bytes": 634097,
+        "rounded_4k_bytes": 749568
+      },
+      {
+        "run": "demo180",
+        "group": "progress",
+        "files": 180,
+        "logical_bytes": 32956,
+        "rounded_4k_bytes": 737280
+      },
+      {
+        "run": "demo180",
+        "group": "protected",
+        "files": 541,
+        "logical_bytes": 2740759,
+        "rounded_4k_bytes": 4431872
+      }
+    ],
+    "note": "Read-only inspection, no replay or key access; 597/595/2 regression counts are authoritative researcher results"
+  },
+  "preservation-checks": {
+    "source_checks": [
+      {
+        "path": "configs/authentication_v2.json",
+        "unchanged": true
+      },
+      {
+        "path": "schemas/auth-audit-v1.schema.json",
+        "unchanged": true
+      },
+      {
+        "path": "schemas/shared-noise-final-attempt-v1.schema.json",
+        "unchanged": true
+      },
+      {
+        "path": "schemas/shared-noise-final-config-v1.schema.json",
+        "unchanged": true
+      },
+      {
+        "path": "schemas/shared-noise-final-plan-v1.schema.json",
+        "unchanged": true
+      },
+      {
+        "path": "src/python/puf_snn/__init__.py",
+        "unchanged": true
+      },
+      {
+        "path": "src/python/puf_snn/auth/__init__.py",
+        "unchanged": true
+      },
+      {
+        "path": "src/python/puf_snn/auth/audit.py",
+        "unchanged": true
+      },
+      {
+        "path": "src/python/puf_snn/auth/binary_window.py",
+        "unchanged": true
+      },
+      {
+        "path": "src/python/puf_snn/auth/config.py",
+        "unchanged": true
+      },
+      {
+        "path": "src/python/puf_snn/auth/credential_verifier.py",
+        "unchanged": true
+      },
+      {
+        "path": "src/python/puf_snn/auth/inference_gate.py",
+        "unchanged": true
+      },
+      {
+        "path": "src/python/puf_snn/auth/sender.py",
+        "unchanged": true
+      },
+      {
+        "path": "src/python/puf_snn/auth/session.py",
+        "unchanged": true
+      },
+      {
+        "path": "src/python/puf_snn/auth/stored_credential.py",
+        "unchanged": true
+      },
+      {
+        "path": "src/python/puf_snn/auth/verifier.py",
+        "unchanged": true
+      },
+      {
+        "path": "src/python/puf_snn/auth/window_message.py",
+        "unchanged": true
+      },
+      {
+        "path": "src/python/puf_snn/experiments/__init__.py",
+        "unchanged": true
+      },
+      {
+        "path": "src/python/puf_snn/experiments/correlated_noise_v1.py",
+        "unchanged": true
+      },
+      {
+        "path": "src/python/puf_snn/experiments/majority3_auth_analysis_v1.py",
+        "unchanged": true
+      },
+      {
+        "path": "src/python/puf_snn/experiments/majority3_auth_runtime_v1.py",
+        "unchanged": true
+      },
+      {
+        "path": "src/python/puf_snn/experiments/majority3_auth_v1.py",
+        "unchanged": true
+      },
+      {
+        "path": "src/python/puf_snn/experiments/shared_noise_final_analysis_v1.py",
+        "unchanged": true
+      },
+      {
+        "path": "src/python/puf_snn/experiments/shared_noise_final_controller_v1.py",
+        "unchanged": true
+      },
+      {
+        "path": "src/python/puf_snn/experiments/shared_noise_final_evidence_v1.py",
+        "unchanged": true
+      },
+      {
+        "path": "src/python/puf_snn/experiments/shared_noise_final_execution_v1.py",
+        "unchanged": true
+      },
+      {
+        "path": "src/python/puf_snn/experiments/shared_noise_final_incremental_guard_v1.py",
+        "unchanged": true
+      },
+      {
+        "path": "src/python/puf_snn/experiments/shared_noise_final_measurement_v1.py",
+        "unchanged": true
+      },
+      {
+        "path": "src/python/puf_snn/experiments/shared_noise_final_nonfinal_integration_v1.py",
+        "unchanged": true
+      },
+      {
+        "path": "src/python/puf_snn/experiments/shared_noise_final_persistence_v1.py",
+        "unchanged": true
+      },
+      {
+        "path": "src/python/puf_snn/experiments/shared_noise_final_plan_v1.py",
+        "unchanged": true
+      },
+      {
+        "path": "src/python/puf_snn/experiments/shared_noise_final_production_v1.py",
+        "unchanged": true
+      },
+      {
+        "path": "src/python/puf_snn/experiments/shared_noise_final_reconciliation_v1.py",
+        "unchanged": true
+      },
+      {
+        "path": "src/python/puf_snn/experiments/shared_noise_windows_execution_v1.py",
+        "unchanged": true
+      },
+      {
+        "path": "src/python/puf_snn/experiments/three_arm_auth_runtime_v1.py",
+        "unchanged": true
+      },
+      {
+        "path": "src/python/puf_snn/experiments/three_arm_auth_v1.py",
+        "unchanged": true
+      },
+      {
+        "path": "src/python/puf_snn/integration.py",
+        "unchanged": true
+      },
+      {
+        "path": "src/python/puf_snn/pipeline_v2.py",
+        "unchanged": true
+      },
+      {
+        "path": "src/python/puf_snn/puf/__init__.py",
+        "unchanged": true
+      },
+      {
+        "path": "src/python/puf_snn/puf/acquisition.py",
+        "unchanged": true
+      },
+      {
+        "path": "src/python/puf_snn/puf/device.py",
+        "unchanged": true
+      },
+      {
+        "path": "src/python/puf_snn/puf/ro_puf.py",
+        "unchanged": true
+      },
+      {
+        "path": "src/python/puf_snn/puf/variables.py",
+        "unchanged": true
+      },
+      {
+        "path": "src/python/puf_snn/reconstruction/__init__.py",
+        "unchanged": true
+      },
+      {
+        "path": "src/python/puf_snn/reconstruction/bch.py",
+        "unchanged": true
+      },
+      {
+        "path": "src/python/puf_snn/reconstruction/credential.py",
+        "unchanged": true
+      },
+      {
+        "path": "tools/profile_desktop_final_readiness_v1.py",
+        "unchanged": true
+      },
+      {
+        "path": "tools/run_shared_noise_guarded_regressions_v1.py",
+        "unchanged": true
+      },
+      {
+        "path": "tools/run_shared_noise_production_fixture_v1.py",
+        "unchanged": true
+      },
+      {
+        "path": "tools/run_shared_noise_windows_v1.py",
+        "unchanged": true
+      },
+      {
+        "path": "tools/shared_noise_windows_ops_v1.py",
+        "unchanged": true
+      }
+    ],
+    "evidence_checks": [
+      {
+        "path": "terminal.txt",
+        "unchanged": true
+      },
+      {
+        "path": "host.json",
+        "unchanged": true
+      },
+      {
+        "path": "preflight/preflight.json",
+        "unchanged": true
+      },
+      {
+        "path": "resource-scenario.json",
+        "unchanged": true
+      },
+      {
+        "path": "demo18-control/supervision.json",
+        "unchanged": true
+      },
+      {
+        "path": "demo180-control/supervision.json",
+        "unchanged": true
+      },
+      {
+        "path": "demo18/windows-summary.json",
+        "unchanged": true
+      },
+      {
+        "path": "demo18/nonfinal-acceptance.json",
+        "unchanged": true
+      },
+      {
+        "path": "demo18/pass-1.json",
+        "unchanged": true
+      },
+      {
+        "path": "demo18/pass-2.json",
+        "unchanged": true
+      },
+      {
+        "path": "demo180/windows-summary.json",
+        "unchanged": true
+      },
+      {
+        "path": "demo180/nonfinal-acceptance.json",
+        "unchanged": true
+      },
+      {
+        "path": "demo180/pass-1.json",
+        "unchanged": true
+      },
+      {
+        "path": "demo180/pass-2.json",
+        "unchanged": true
+      }
+    ]
+  },
+  "version": "final-resource-assessment-2026-12-04",
+  "checkpoint_optimization_implemented": false,
+  "reserved_scientific_attempts": 0,
+  "reserved_random_stream_draws": 0,
+  "focused_tests": "python.exe : test_artificial_metadata_and_outcomes_use_no_seed_or_measurement_rng (test_characterize_shared_noise_resou\r\nrces_v1.CharacterizationTests.test_artificial_metadata_and_outcomes_use_no_seed_or_measurement_rng) ... ok\r\nAt line:9 char:6\r\n+ '@ | & .venv\\Scripts\\python.exe -B - *> tmp/resource-feasibility-2026 ...\r\n+      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\r\n    + CategoryInfo          : NotSpecified: (test_artificial...ent_rng) ... ok:String) [], RemoteException\r\n    + FullyQualifiedErrorId : NativeCommandError\r\n \r\ntest_checkpoint_counts_match_explicit_segment_visits (test_characterize_shared_noise_resources_v1.CharacterizationTests\r\n.test_checkpoint_counts_match_explicit_segment_visits) ... ok\r\ntest_invalid_counts_refused \r\n(test_characterize_shared_noise_resources_v1.CharacterizationTests.test_invalid_counts_refused) ... ok\r\ntest_streamed_encoding_count_is_exact \r\n(test_characterize_shared_noise_resources_v1.CharacterizationTests.test_streamed_encoding_count_is_exact) ... ok\r\n\r\n----------------------------------------------------------------------\r\nRan 4 tests in 0.028s\r\n\r\nOK\r\n",
+  "recommended_terminal_full_scan_model": {
+    "per_observer_visits": 215520,
+    "unpadded_seconds": 47236.38850596246,
+    "padded_2x_hours": 26.242438058868032,
+    "planning_hours": 36,
+    "proposed_stop_hours": 48,
+    "qualified_upper_bound": false
+  }
+}

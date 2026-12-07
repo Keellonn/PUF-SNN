@@ -1,11 +1,15 @@
 # Project documentation
 
 Start here for the current work, then use the topic and weekly links below.
-Filenames keep the existing naming style. Older reports remain at their recorded
-paths because experiment receipts, scripts and research logs refer to them.
+Filenames keep the existing naming style. Historical scientific reports retain
+their recorded paths. Week 12 internal engineering reports are archived locally
+and are not part of the tracked documentation.
 
 ## Current work
 
+- [Week 12 research consolidation and execution readiness](week12/README.md)
+- [Final correlated-noise experiment implementation](week12/final-experiment-implementation.md)
+- [Final correlated-noise experiment execution reference](week12/final-experiment-execution.md)
 - [Week 10 overview](week10/README.md)
 - [Study decisions and remaining work](week10/week10-study-status.md)
 - [Source recording, replay and the two work groups](week10/week10-source-recording-plan.md)
@@ -33,7 +37,12 @@ paths because experiment receipts, scripts and research logs refer to them.
 
 ## Reports by week
 
-Current follow-up: [Week 11 technical review and open acquisition checks](week11/README.md).
+Current correlated-noise follow-up: [Week 12 documentation index](week12/README.md).
+Separate acquisition follow-up: [Week 11 technical review and open acquisition checks](week11/README.md).
+
+Week 12 internal engineering reports and terminal runbooks are archived locally,
+excluded from Git; their historical path references remain unchanged. The
+governing scientific specification remains in Week 11.
 
 | Week | Documents |
 |---|---|
@@ -46,6 +55,8 @@ Current follow-up: [Week 11 technical review and open acquisition checks](week11
 | 8 | [Controlled comparisons and reproduction](week8/README.md) |
 | 9 | [Logger accounting, calibration and bounded replay](week9/README.md) |
 | 10 | [Current source-data proposal and study decisions](week10/README.md) |
+| 11 | [Technical review, calibration provenance and proposed final specification](week11/README.md) |
+| 12 | [Scientific implementation, qualification, resources and execution decisions](week12/README.md) |
 
 ## Writing, logs and retained material
 
