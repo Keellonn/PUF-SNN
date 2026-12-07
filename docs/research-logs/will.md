@@ -4307,4 +4307,12 @@ Identified remaining requirements for independent reproduction in a compatible e
 - Reconciled the existing Week 11 documentation with the current implementation.
 - Updated the research log and recorded remaining pre-freeze requirements.
 
-## 10:19pm - 
+## 10:19pm - 11:59pm (1.67 Hours)
+- Finalized proposed frozen correlated-noise experiment
+- Updated existing documentation to reflect finalized design
+
+# Monday December, 7
+
+## 12:00am - 12:16am (0.27 Hours)
+- Requested feedback/approval from Dr. Garcia on proposed frozen experiment
+- Updated research log and hours
