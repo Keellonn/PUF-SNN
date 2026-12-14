@@ -1570,3 +1570,70 @@ Read and used Dr. Garcia's advice on the presentation format, what it must inclu
 - Removed weekly progress framing and identified background material to move to the appendix.
 - Prepared the replacement images, editable figures and notes for updating the slideshow.
 - Prepared an email to Bruce Buskill requesting a private project SharePoint site, following Warren’s referral. Explained its planned use and requested Dr. Garcia as an owner, with Will and me as members.
+
+## Thursday, December 3, 2026 - 1.37 hours
+
+### 1:04 PM - 1:44 PM - 0.67 hours
+
+- Attended the lab meeting and listened to the research presentations.
+
+### 1:45 PM - 2:27 PM - 0.70 hours
+
+- Started the Quest 3 study application in Protocol Management.
+- Used the existing protocol and consent drafts to work through the project information and identify fields that needed confirmation, filled out multiple choice
+
+## Monday, December 7, 2026 - 1.92 hours
+
+### 5:15 PM - 7:10 PM - 1.92 hours
+
+- Reviewed the protocol and supporting documents against the portal’s upload categories and marked missing details to ask Sadman about.
+- Made drafts of the recruitment invitation and the forms staff would use to document eligibility, trial outcomes, and visit events.
+- Checked where the grant and training information belonged, verified my CITI status, and clarified what the consent and safety rehearsal would cover.
+
+## Tuesday, December 8, 2026 - 3.13 hours
+
+### 1:16 PM - 2:19 PM - 1.05 hours
+
+- Met with Sadman to go through questions about the protocol, consent form, recruitment materials, and study procedures.
+- Used his answers to work through recruitment through  the online signup and in-person consent process, and the three-year data retention plan.
+- Identified what still needed Dr. Garcia’s input, including funding and who could access participant recordings.
+
+### 5:48 PM - 6:01 PM - 0.22 hours
+
+- Asked Dr. Garcia the questions that I still had after speaking with Sadman, including funding, participant eligibility, staff preparation, and collaborator access.
+- Checked the Personnel page in Protocol Management and confirmed that her PI acknowledgment was recorded.
+
+### 9:11 PM - 11:03 PM - 1.87 hours
+
+- Updated the six IRB documents with Sadman’s and Dr. Garcia’s answers. Documented the study’s funding status, consent and withdrawal procedures, and who would handle participant recordings.
+- Clarified how we would store coded motion files separately from participant contact and consent records.
+- Built the Microsoft Forms signup and tested that people who declined consent or did not meet eligibility requirements would skip the contact and scheduling questions.
+- Added the signup link to the relevant documents and kept responses closed pending IRB approval.
+
+## Wednesday, December 9, 2026 - 2.82 hours
+
+### 12:54 PM - 2:32 PM - 1.63 hours
+
+- Planned the presentation with Will and divided the authentication and motion-analysis topics between us.
+- Revised all six IRB files after Dr. Garcia confirmed that up to 20 participants should complete the same study procedure. Updated the schedule to allow up to five visits per week.
+- Added the $20 Amazon gift card and $400 total budget, and updated the contact information for study and scheduling questions.
+- Documented that we would finish the equipment checks before scheduling participants and finalize the recording, processing, and analysis settings before collecting evaluation data. Checked the revised packet for consistency and layout.
+
+### 7:01 PM - 8:12 PM - 1.18 hours
+
+- Built the shared nine-slide deck using Will’s calibration results and the current status of the correlation experiment.
+- Prepared figures on the Quest recording workflow, synthetic model results, laptop timing, and participant visit. Wrote speaker notes for a roughly five-minute section each.
+- Updated the study slide to show that the IRB application had been submitted and approval was pending. Simplified the slide wording and exported the deck for use in Google Slides.
+
+## Thursday, December 10, 2026 - 3.52 hours
+
+### 10:33 AM - 12:38 PM - 2.08 hours
+
+- Revised my slides and speaker notes and practiced my part of the presentation.
+- Practiced explaining each slide, running through it multiple times, tweaking wording on slides / speaker notes again.
+
+### 12:56 PM - 2:22 PM - 1.43 hours
+
+- Presented our presentation during the lab meeting.
+- Covered the Quest recording workflow, replay checks, model results, laptop timing, and the proposed 20-participant study.
+- Listened to the 4 other presentations
