@@ -1637,3 +1637,37 @@ Read and used Dr. Garcia's advice on the presentation format, what it must inclu
 - Presented our presentation during the lab meeting.
 - Covered the Quest recording workflow, replay checks, model results, laptop timing, and the proposed 20-participant study.
 - Listened to the 4 other presentations
+
+## Monday, December 14, 2026 - 3.14 hours
+
+### 5:30 - 6:48 - 1.30 hours
+
+- Worked through mandatory Virginia Tech employee compliance trainings for my research assistant position.
+- Reviewed workplace safety, emergency preparedness and disaster response procedures.
+- Covered cybersecurity practices, including phishing prevention, password security and protecting sensitive information.
+- Reviewed university anti-discrimination and harassment policies, employee responsibilities and reporting procedures.
+
+### 7:28 PM - 8:54 PM - 1.43 hours
+
+- Troubleshot the replacement Quest 3 controllers after encountering issues with trigger inputs. Used hand tracking to complete Wi-Fi setup and resolved the controller issue by replacing the dead batteries.
+- Established a wired connection between the headset and laptop using Meta Horizon Link. Verified USB 3 compatibility and a connection speed of 3.0 Gbps.
+- Investigated why Unity was unable to access headset tracking despite successfully establishing a connection.
+- Resolved an unknown source restriction through Meta Horizon Link and verified that Unity was receiving live head tracking information.
+- Investigated intermittent tracking interruptions and situations where the application interface disappeared from view.
+- Identified a rendering issue where the left eye displayed the application correctly while the right eye displayed a gray screen.
+- Reproduced the issue using Unity's Both Eyes preview and switched the PC OpenXR rendering mode from Single Pass Instanced to Multi-pass, allowing each eye to render separately.
+- Troubleshot an issue where Unity immediately exited Play Mode. Reviewed Meta runtime logs and identified repeated requests to close the previous Unity session.
+- Restarted Unity and confirmed that both eyes displayed the application correctly with head tracking available.
+- Performed a headset test covering all five movement categories and tested the recording sequence, movement prompts, rest periods, and transition between blocks.
+- Reviewed the trial records and confirmed eight accepted recordings, one interrupted trial, and one unattempted trial.
+- Verified that all eight accepted recordings contained 120 processed samples across two seconds at 60 Hz.
+- Confirmed approximately 72 Hz source sampling, 1,158 valid tracking samples, zero invalid samples, and a maximum sampling gap of 27.2 ms, below our 50 ms threshold.
+- Verified all eight saved recordings against their SHA-256 checksums and documented the remaining equipment checks and limitations.
+- Kept the development recordings separate from participant evaluation data.
+
+## Tuesday, December 15, 2026 - 0.33 hours
+
+### 3:30 - 3:50 PM - 0.33 hours
+
+- Attended performance review
+- Talked with Dr. Garcia on expectations in the future as well as achievements and mistakes
