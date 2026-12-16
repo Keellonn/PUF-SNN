@@ -3106,6 +3106,233 @@ The primary research question remains,
 
 **How much of Majority-3's reconstruction reliability advantage is retained when repeated PUF measurements experience increasingly correlated measurement noise?**
 
+## Final Correlated-Noise Experiment Execution
+
+Following Dr. Garcia's approval of the proposed scientific methodology, I completed the remaining experimental preparation, technical review, and execution authorization requirements on December 8.
+
+The approved experimental design retains,
+
+- 120 simulated PUF devices organized into 20 groups of six
+- Six experimental conditions
+- Three credential-source policies
+- 36,000 matched trial blocks
+- 108,000 total planned authentication attempts
+- A(0.90) as the principal statistical contrast
+- Paired whole-device bootstrap uncertainty analysis
+- Separate whole-group sensitivity analysis
+
+### Experiment Preparation and Operational Troubleshooting
+
+Before initiating scientific execution, I encountered several operational issues associated with the Windows execution environment and experimental evidence requirements.
+
+| Operational Issue | Resolution / Status |
+|---|---|
+| Insufficient system commit headroom | Resolved before execution |
+| Incomplete supervisor exit-code documentation | Documented evidence limitation |
+| Excessive filesystem permissions on protected artifacts | Corrected; historical access limitations retained |
+| PowerShell ownership and evidence-verification failures | Addressed and verified |
+| VS Code remaining open with extensions violating established access-control requirements | Corrected repository permissions and closed VS Code |
+| Access-verification helper defect | Corrected in memory and successfully verified |
+
+The recurring repository permission changes were attributed to a sandbox refresh initiated by the Codex extension within VS Code. I corrected the affected repository-root permissions and verified that the other 4,274 recorded security descriptors remained unchanged.
+
+Following these corrections, the prepared-artifact review and resource admission requirements passed, allowing the authorized experiment to proceed.
+
+### Initial Scientific Execution
+
+I launched the first supervised final correlated-noise experiment on December 8 at approximately 10:36 PM EST.
+
+The experiment terminated at 10:42:36 PM EST following an integrity fault during the second scientific attempt.
+
+The recorded execution state was,
+
+| Execution Metric | Recorded Value |
+|---|---:|
+| Planned experimental attempts | 108,000 |
+| Recorded attempt starts | 2 |
+| Recorded completed attempts | 1 |
+| Recorded integrity faults | 1 |
+| Completed journal segments | 0 |
+| Supervised execution time | Approximately 379 seconds |
+| Final experimental acceptance | Incomplete |
+
+The first Majority-3 attempt completed, while the subsequent Stored-Provisioned attempt encountered an integrity fault.
+
+The experiment terminated under the existing first-fault stopping procedure. No automatic resumption, retry, or replacement of experimental attempts occurred.
+
+The incomplete execution is not eligible for final statistical analysis.
+
+### Execution Failure Investigation
+
+Following termination, I conducted a read-only investigation of the retained execution evidence and experimental source code.
+
+The investigation included,
+
+- Reviewing supervisor termination records
+- Examining the recorded journal events and fault classification
+- Reviewing resource-monitoring records
+- Identifying the last successfully published experimental artifacts
+- Examining operation counts associated with the failed attempt
+- Tracing the Stored-Provisioned execution and credential-validation pathways
+- Comparing fixture-specific implementation requirements with the final production execution pathway
+
+The failed Stored-Provisioned attempt recorded,
+
+- One stored-credential retrieval
+- Zero PUF readings
+- Zero BCH reconstructions
+- Zero majority-voting operations
+- One terminal integrity fault
+
+The protected invocation record was successfully published. However, the corresponding protocol evidence and completed attempt record were not published.
+
+No resource-limit violation was identified as the cause of termination.
+
+### Identified Implementation Defect
+
+The source-code investigation identified a fixture-to-production integration defect within the `_retrieval_outcome()` function in,
+
+`src/python/puf_snn/experiments/shared_noise_final_nonfinal_integration_v1.py`
+
+The function validates the stored credential's device and enrollment identities against hardcoded nonfinal fixture constants rather than the identities associated with the current experimental enrollment.
+
+The existing comparison uses,
+
+- `DEVICE`
+- `ENROLLMENT`
+- `enrollment.helper.config.version`
+
+This creates a conflict when the function evaluates a correctly provisioned credential belonging to a final-study device with different device and enrollment identities.
+
+The production execution pathway can consequently classify a valid stored credential as malformed, potentially triggering the `retrieval-outcome-conflict` integrity check.
+
+This implementation defect is consistent with the observed execution failure and is considered its highly probable cause. Definitive runtime attribution remains unavailable because the original exception diagnostic was suppressed.
+
+### Qualification and Diagnostic Limitations
+
+The failure also identified limitations in the previous experimental qualification process.
+
+The successful 18-attempt and 180-attempt nonfinal qualification experiments each used one simulated device. The fixture identities matched the hardcoded identities within the retrieval evaluator.
+
+Increasing the number of attempts without introducing different device and enrollment identities therefore did not expose this implementation defect.
+
+Additionally, the execution infrastructure suppressed the original exception diagnostic and retained only a general integrity-fault classification.
+
+These findings establish three areas requiring corrective work,
+
+- Fixture-specific dependencies within the production execution pathway
+- Insufficient qualification coverage across different simulated device and enrollment identities
+- Insufficient runtime exception diagnostics for determining the specific cause of unexpected termination
+
+### Evidence Preservation
+
+Following the execution failure, I preserved the original frozen candidate, incomplete experimental evidence, authorization records, and supporting operational documentation.
+
+The preservation process included,
+
+- Seven separate experimental and supporting artifact trees
+- 2,259 archived files
+- SHA-256 file-integrity verification
+- File-length and directory-namespace verification
+- Successful restoration and comparison against the original preserved artifacts
+
+The original frozen candidate identity remains,
+
+`a961869e62672a7dd326548fb95d51138e8f23ace1a0b10fc56902b0912d3cf9`
+
+The incomplete execution remains preserved under,
+
+`week9-shared-noise-final-v1-20261208-a961869e-01`
+
+The investigation did not inspect protected scientific outcomes or regenerate reserved experimental streams.
+
+The preserved evidence does not establish that no earlier unauthorized filesystem access occurred. This historical limitation remains documented.
+
+## Proposed Corrective Implementation and Experiment Re-freezing
+
+The next phase will focus on correcting the identified execution defect and strengthening qualification coverage without changing the approved scientific methodology.
+
+### Proposed Implementation Correction
+
+The proposed correction replaces the hardcoded fixture identities within the stored-credential retrieval evaluator with the current enrollment identities.
+
+The corrected comparison will use,
+
+- `enrollment.device_id`
+- `enrollment.enrollment_id`
+- `enrollment.helper.config.version`
+
+This correction is intended to preserve the existing credential-integrity and identity-binding requirements while allowing the evaluator to operate across the complete final-study device population.
+
+No existing authentication or integrity checks will be removed.
+
+### Additional Qualification Requirements
+
+Before re-freezing the experimental implementation, I plan to,
+
+- Conduct a focused source-code audit for remaining fixture-specific dependencies within the production execution pathway
+- Implement targeted regression tests using multiple isolated, nonreserved device and enrollment identities
+- Validate correct and incorrect stored-credential identity bindings
+- Exercise all three credential-source policies across multiple simulated devices
+- Improve runtime fault diagnostics without exposing protected credential material or scientific outcomes
+- Validate journal segment transitions and checkpoint retention
+- Complete both reconciliation passes and experimental acceptance under isolated nonfinal conditions
+- Review the applicability of previous qualification evidence to the corrected implementation
+- Reassess the computational and operational execution requirements
+
+Future supervised execution will use standalone PowerShell terminals with VS Code and interfering extensions closed to prevent recurrence of the identified filesystem permission changes.
+
+### Experimental Re-freezing and Replacement Execution
+
+Following successful corrective implementation and qualification, I plan to,
+
+- Document all source-code changes and their technical justification
+- Verify that the approved scientific methodology remains unchanged
+- Obtain the appropriate faculty disposition regarding the incomplete execution and reuse of reserved experimental streams
+- Re-freeze the corrected source and runtime environment under a new candidate identity
+- Complete the affected technical and prepared-artifact reviews
+- Obtain separate execution authorization
+- Launch a replacement experiment under a new run identity and single-use execution permit
+
+The original incomplete experiment and frozen candidate will remain preserved as historical evidence.
+
+No changes are currently proposed to,
+- Experimental conditions
+- Simulated PUF model
+- Credential reconstruction methodology
+- Authentication protocol
+- Experimental allocation
+- Statistical endpoints
+- Seed policy
+- Statistical analysis
+- Experimental stopping rules
+
+## Findings, Limitations, and Conclusions
+
+The first final correlated-noise experiment successfully progressed through scientific approval, experimental preparation, technical review, execution authorization, and supervised initialization.
+
+However, the experiment terminated during its second scientific attempt due to a recorded integrity fault within the Stored-Provisioned control pathway.
+
+The subsequent investigation identified a fixture-to-production integration defect as the highly probable cause of termination. Additional qualification and diagnostic limitations were also identified.
+
+The primary accomplishments from the execution and investigation include,
+- Successfully prepared the complete 108,000-attempt experimental allocation
+- Resolved the identified pre-execution operational blockers
+- Observed first-fault termination without automatic resumption or retry
+- Preserved and verified 2,259 experimental and supporting evidence files
+- Identified a concrete implementation defect within the stored-credential validation pathway
+- Established a proposed corrective implementation and regression qualification approach
+
+The execution failure does not establish a defect in the approved correlated-noise scientific methodology. However, successful qualification of the corrected implementation remains necessary before another final experiment can be conducted.
+
+The previously completed calibration results remain separate from the incomplete final experiment.
+
+No final scientific conclusions regarding the effect of correlated noise on Majority-3 reconstruction reliability have been generated.
+
+The primary research question remains,
+
+**How much of Majority-3's reconstruction reliability advantage is retained when repeated PUF measurements experience increasingly correlated measurement noise?**
+
 # Hours and Work:
 
 # Tuesday September, 9
@@ -4316,3 +4543,65 @@ Identified remaining requirements for independent reproduction in a compatible e
 ## 12:00am - 12:16am (0.27 Hours)
 - Requested feedback/approval from Dr. Garcia on proposed frozen experiment
 - Updated research log and hours
+
+## 5:10pm - 6:24pm (1.23 Hours)
+- Completed Virginia State Employee Safety and Disaster Awareness Testing
+- Completed Cybersecurity Essentials for Student Employees
+- Completed READ: Respect in Employment and Anti-Discrimination Complicance Training
+
+# Tuesday December, 8
+
+## 1:22pm - 2:17pm (0.92 Hours)
+- In lab time with Keegan
+- Our IRB proposal was reviewed by Sadman and he gave us feedback before submission.
+- Worked on slideshow and presentation content in preparation for Thursday.
+
+## 4:22pm - 6:30pm (2.13 Hours)
+- Began the final correlated-noise experiment preparation process.
+- Reviewed and documented faculty approval of the experimental methodology.
+- Reviewed the frozen experimental configuration, source-code identity, and technical qualification evidence.
+- Completed researcher technical acceptance and preparation authorization.
+- Addressed insufficient system memory headroom before experiment preparation.
+- Successfully completed supervised experiment preparation
+  - Generated the experimental schedule for 108,000 planned attempts.
+  - Prepared 120 simulated device enrollments.
+- Conducted prepared-artifact integrity and reproducibility reviews.
+- Identified filesystem access-control issues that prevented immediate scientific execution
+
+## 8:09pm - 11:52pm (3.72 Hours)
+- Continued troubleshooting operational issues preventing final experiment execution.
+- Identified and corrected filesystem access-control violations caused by VS Code remaining open with interfering extensions.
+- Resolved PowerShell evidence-verification and access-verification issues.
+- Finalized prepared-artifact review and execution authorization.
+- Launched the first supervised final correlated-noise experiment at approximately 10:36pm.
+- Experiment terminated at 10:42pm due to an integrity fault during the second scientific attempt.
+- Preserved the incomplete experiment and verified the archival and restoration of 2,259 files across seven artifact trees.
+- Conducted a root-cause investigation of the execution failure.
+- Identified a probable cause involving hardcoded fixture identities within the production execution path.
+- Identified gaps in production qualification coverage and runtime exception diagnostics.
+- Developed a proposed corrective approach involving implementation corrections and targeted regression testing
+
+# Wednesday December, 9
+
+## 9:30pm - 11:03pm (1.55 Hours)
+- Finalized slideshow and presentation approach
+- Practiced presentation of my slides
+  - Focused on clear explanations of experiments and results
+
+# Thursday December, 10
+
+## 11:32am - 12:36pm (1.07 Hours)
+- Practiced presentation with Keegan
+- In-person preparation of delivery
+- Gave feedback of each other's section and presentation
+
+## 1:00pm - 2:20pm (1.33 Hours)
+- Weekly meeting
+- Listened to Zeeshawn's presentation
+- Listened to Warren's presentation
+- Listened to Colin and Grace's presentation
+- Listened to Yahia's presentation
+- Presented with Keegan to the group
+  - Overall, delivery was solid
+  - Still need to work on my "umm" tendenacy
+  - The audience appeared engaged during my slides
